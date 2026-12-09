@@ -1,3 +1,11 @@
+**⚠️ IMPORTANT / IMPORTANTE: 60 REAL FPS ARE NOT YET CONFIRMED. / LOS 60 FPS REALES TODAVÍA NO ESTÁN CONFIRMADOS.**
+
+**The FPGA Vision demonstration is viewed through a webpage. We have NOT verified whether that page delivers a continuous 60-FPS live video stream or periodically refreshed images. We also have NOT independently established that NovaGPU renders 60 new, distinct scene frames per second.** The HUD has shown approximately 59–60 render/presentation counts, and the video interface operates with a nominal 1280×720/60 Hz scanout cadence, but neither proves 60 distinct rendered frames or smooth motion. Screen recordings can contain repeated frames. The cube also currently rotates through a limited set of discrete orientations.
+
+**COMMUNITY HARDWARE VALIDATION WELCOME: If you own a suitable FPGA board and video-output hardware, please try reproducing this Beta on a physical setup and share independently captured results.** See [How to test on a physical FPGA](#community-physical-fpga-testing). This is an invitation to voluntary, credited technical verification—not a claim that the design is plug-and-play on every board.
+
+---
+
 <div align="center">
 
 # NovaGPU TS1T — Experimental FPGA GPU · Beta
@@ -69,6 +77,18 @@ VRAM or generic GPU command processor is demonstrated here.
 The 13.470 ns constraint is retained; **successful fitting alone does not
 establish comprehensive board-level timing**. The true result is a
 constrained experimental demonstration, not an ASIC PPA projection.
+
+## Community physical FPGA testing
+
+**We would appreciate independent tests from FPGA developers.** We currently observe the renderer through the FPGA Vision web lab, where the output may be presented as occasional image captures rather than a full live feed. A local monitor or a real 60-FPS hardware capture would help distinguish (1) the physical video scanout rate, (2) how often the renderer completes a frame, and (3) how often a genuinely new scene is displayed.
+
+**Will a physical board connected to a 1280×720 monitor work? Only if the electrical interface and timing are made compatible.** The current top-level RTL was designed for the FPGA Vision C10 Video setup. It receives an external pixel clock and video timing signals (`clk`, `de_in`, `hs_in`, `vs_in`) from the laboratory, and outputs parallel 8-bit R/G/B plus `de_out`, `hs_out`, `vs_out`, and `clk_o`. It **does not itself generate HDMI, DisplayPort or VGA signaling or independent 720p timing**. Simply loading the `.sof` onto an arbitrary FPGA with an HDMI connector, or connecting the 3.3-V parallel RGB pins directly to an HDMI socket, **will not work and may damage hardware**.
+
+For a local physical test, use the same supported device and wiring as the laboratory **or** port the design to your board: adapt the QSF pinout/device; provide the required nominal 74.25 MHz pixel-clock and 1280×720 timing source; supply a correctly specified parallel-RGB-to-monitor interface (for example, an appropriately designed bridge/transmitter); verify I/O voltages, polarity and setup/hold constraints; then recompile, rerun all digital QA and check every applicable TimeQuest corner. Other FPGAs need a new resource/timing assessment; the current binary is not portable.
+
+Please report your board model, pin/clock/video interface, exact source commit, Quartus/EDA tool versions, QA counts, fitted resources, timing reports, and the resulting video or raw capture. Ideally, record independently measured pixel-clock/refresh timing **and** unique completed/presented frame IDs or hashes. A recording encoded at 60 FPS is not enough by itself: it may repeat the same source image many times. A visibly discrete 16-pose rotation is not itself proof of a broken 60-Hz video signal. We welcome failed experiments and bug reports too, as long as observations are clearly separated from hypotheses.
+
+**Source-use permission:** the [evaluation license](LICENSE) allows non-commercial personal study, simulation, synthesis and hardware evaluation; it does **not** permit integrating NovaGPU RTL into another project or redistributing modified source without separate permission. Any external board adaptation should be used within those evaluation terms.
 
 ## Quick start
 
