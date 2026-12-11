@@ -2,7 +2,7 @@
 
 **Fecha:** 11 de diciembre de 2026. **Nombre del proyecto público:** NovaGPU TS1T 1.0. **Estado:** demostrador experimental FPGA con etapa 16 ensayada por el desarrollador y etapa 17 planificada. No es una tarjeta gráfica comercial ni una especificación de soporte OpenGL/DirectX.
 
-> **Procedencia y revisión.** El material técnico más reciente proviene de un ZIP de la etapa 16 enviado por el desarrollador, una reparación posterior de dos archivos RTL y ocho informes TimeQuest de su compilación en Windows. La rama principal histórica de ambos repositorios se encontraba aún en Beta 2 de 9/12/2026. Por eso **ninguna métrica de etapa 16 debe atribuirse al RTL Beta 2 de la rama principal** sin importar y verificar exactamente las fuentes y el binario correspondientes. Los informes nuevos son evidencia aportada por el propietario, no una ejecución independiente en el entorno de GitHub. Este dossier no declara que la etapa 17 se haya ejecutado.
+> **Procedencia y revisión.** El material técnico más reciente proviene de un ZIP de la etapa 16 enviado por el desarrollador, una reparación posterior de dos archivos RTL y ocho informes TimeQuest de su compilación en Windows. El árbol Beta 2 de 9/12/2026 está conservado en `versions/beta2_snapshot_2026-12-09/`. Las fuentes de etapa 16 se han sincronizado a `main`; **los reportes temporales sólo se pueden asociar definitivamente con este commit después de verificar la identidad del bitstream y los hashes de la compilación**, y no deben atribuirse al respaldo Beta 2. Los informes nuevos son evidencia aportada por el propietario, no una ejecución independiente en el entorno de GitHub. Este dossier no declara que la etapa 17 se haya ejecutado.
 
 ## 1. Hardware y reloj
 
@@ -73,7 +73,7 @@ Los **128 rayos × 12 triángulos = 1.536** son un máximo de parejas sometidas 
 | Removal, multi-corner, 30 rutas | **+3,830** | 0 |
 | Ancho de pulso, Slow 100 °C, 30 rutas | **+6,115** | 0 |
 
-El fichero de rutas sin restricciones muestra **0** relojes, entradas y salidas sin restringir, en setup y hold. El camino más exigente de setup se trasladó a **ROM poses → gia_predictor scores**, seguido por rutas del interpolador UV. **Los reportes son de la compilación del desarrollador y no del HEAD histórico Beta 2 de GitHub.** El reporte de pulso identifica explícitamente Slow 100 °C; no extender este resultado de pulso a esquinas ausentes. El margen mínimo de setup es positivo pero pequeño; un cambio de contenido ROM exige nueva evaluación.
+El fichero de rutas sin restricciones muestra **0** relojes, entradas y salidas sin restringir, en setup y hold. El camino más exigente de setup se trasladó a **ROM poses → gia_predictor scores**, seguido por rutas del interpolador UV. **Los reportes son de la compilación del desarrollador; falta corroborar el bitstream correspondiente para trazar inequívocamente las cifras al commit.** El reporte de pulso identifica explícitamente Slow 100 °C; no extender este resultado de pulso a esquinas ausentes. El margen mínimo de setup es positivo pero pequeño; un cambio de contenido ROM exige nueva evaluación.
 
 ## 6. ¿Cuántos FPS reales?
 

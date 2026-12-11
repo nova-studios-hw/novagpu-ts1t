@@ -6,7 +6,7 @@
 
 El demostrador más reciente compartido por el desarrollador es **etapa 16**, con cubo animado, 640×480 de render, imagen 4:3 de 960×720 centrada en 1280×720, sombras por TTU y un diseño Cyclone 10 LP que usa **74,25 MHz**. Los reportes TimeQuest aportados para la revisión reparada muestran **setup +0,340 ns**, **hold +0,212 ns**, **recovery +6,447 ns** y **removal +3,830 ns**, sin violaciones en las rutas listadas y **0 rutas sin restricciones**; mínimo ancho de pulso Slow 100 °C **+6,115 ns**. Los datos son reportes entregados por el propietario, **no una compilación ejecutada desde este commit**. El vídeo muestra animación, pero **no certifica 60 FPS reales de cuadros distintos**.
 
-**Importante sobre este repositorio:** su RTL histórico de rama principal proviene de Beta 2. La actualización actual publica la documentación del progreso posterior, **no reemplaza ni certifica silenciosamente el diseño Beta 2 como el código exacto de etapa 16**. Para reproducir etapa 16 se necesita su ZIP de fuentes y su proyecto lab/lane.qpf correspondiente, además de vincular informes y SOF mediante hash de la misma compilación.
+**Fuentes actuales en `main`:** esta revisión incluye el RTL de la **etapa 16** en `rtl/` (34 módulos), el top `lab/lane.v`, `lab/pose.hex`, `lab/lane.qpf`, QSF/SDC y bancos de prueba en `verification/`. **La Beta 2 quedó respaldada íntegramente en `versions/beta2_snapshot_2026-12-09/`**. Los reportes TimeQuest proceden del desarrollador; falta contrastar el `.sof` reparado y los hashes de la misma compilación antes de atribuirlos inequívocamente a un commit. La etapa 17 continúa como PLAN.
 
 ## Documentación de 1.0
 
