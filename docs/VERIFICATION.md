@@ -1,3 +1,5 @@
+> ARCHIVO HISTÓRICO BETA 2 (9 DE DICIEMBRE DE 2026). Este texto refleja la revisión anterior. Para el avance de NovaGPU TS1T 1.0, la evidencia de la etapa 16 y el plan acotado de la etapa 17, consulte [dossier técnico](NOVAGPU_1_0_DOSSIER_TECNICO.md).
+
 # Verification and evidence ledger — Beta
 
 All figures below come from developer-provided outputs and remote lab
