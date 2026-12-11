@@ -1,0 +1,113 @@
+`timescale 1ns/1ps
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+module reciprocal_lut #(
+  parameter LUT_DEPTH  = 1024,  
+  parameter DATA_WIDTH = 32,    
+  parameter Q          = 16     
+)(
+  input  wire [DATA_WIDTH-1:0] dividend,
+  input  wire [$clog2(LUT_DEPTH)-1:0] index,
+  output wire [DATA_WIDTH-1:0] reciprocal
+);
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  reg [DATA_WIDTH-1:0] lut [0:LUT_DEPTH-1];
+
+  
+  
+  initial begin
+    integer i;
+    reg [DATA_WIDTH-1:0] value;
+    for (i = 1; i < LUT_DEPTH; i = i + 1) begin
+      value = i << Q;  
+      lut[i] = (1 << Q) * (1 << Q) / value;  
+    end
+    lut[0] = {1'b0, {(DATA_WIDTH-1){1'b1}}};  
+  end
+
+  
+  
+  wire [$clog2(LUT_DEPTH)-1:0] safe_index = (index < LUT_DEPTH) ? index : (LUT_DEPTH - 1);
+  assign reciprocal = lut[safe_index];
+
+endmodule
+
+
+
+
+
+
+
+module reciprocal_multiplier #(
+  parameter DATA_WIDTH = 32,
+  parameter Q          = 16
+)(
+  input  wire signed [DATA_WIDTH-1:0] numerator,
+  input  wire signed [DATA_WIDTH-1:0] denominator,
+  input  wire                          den_is_zero,
+  output wire signed [DATA_WIDTH-1:0] result
+);
+
+  
+  localparam LUT_BITS = 9;  
+  localparam LUT_SIZE = 1 << LUT_BITS;
+
+  reg [DATA_WIDTH-1:0] lut [0:LUT_SIZE-1];
+
+  
+  initial begin
+    integer i;
+    reg [DATA_WIDTH-1:0] value;
+    for (i = 1; i < LUT_SIZE; i = i + 1) begin
+      value = i << Q;
+      lut[i] = (1 << Q) * (1 << Q) / value;
+    end
+    lut[0] = {1'b0, {(DATA_WIDTH-1){1'b1}}};
+  end
+
+  wire [LUT_BITS-1:0] idx = (denominator[LUT_BITS-1:0] < LUT_SIZE) ?
+                            denominator[LUT_BITS-1:0] : LUT_SIZE - 1;
+  wire [DATA_WIDTH-1:0] inv_den = lut[idx];
+
+  
+  wire signed [2*DATA_WIDTH-1:0] prod = numerator * inv_den;
+  wire signed [DATA_WIDTH-1:0] scaled = prod >>> Q;
+
+  
+  assign result = den_is_zero ? 32'sh80000000 : scaled;
+
+endmodule

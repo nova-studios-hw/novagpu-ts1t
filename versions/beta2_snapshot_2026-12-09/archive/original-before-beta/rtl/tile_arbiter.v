@@ -1,0 +1,129 @@
+`timescale 1ns/1ps
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+module tile_arbiter #(
+    parameter DATA_WIDTH = 128,
+    parameter SCREEN_W   = 640,
+    parameter SCREEN_H   = 480
+)(
+    input  wire                   clk,
+    input  wire                   rst_n,
+
+    input  wire [DATA_WIDTH-1:0]  frag_in,
+    input  wire                   frag_valid,
+    output reg                    frag_ready,
+
+    output reg  [31:0]            pixel_color,
+    output reg  [18:0]            pixel_addr,
+    output reg                    pixel_write,
+
+    output reg  [15:0]            fragments_written,
+    output reg  [15:0]            fragments_discarded
+);
+
+    
+    
+    
+    wire [31:0] tok_color  = frag_in[127:96];
+    wire [31:0] tok_z      = frag_in[95:64];
+    wire [15:0] tok_px     = frag_in[63:48];
+    wire [15:0] tok_py     = frag_in[47:32];
+    wire        tok_valid  = frag_in[0];
+
+    
+    reg [31:0] z_buf [0:63];
+    wire [5:0] z_idx = tok_px[5:0] ^ tok_py[5:0];
+    wire       z_pass = (tok_z <= z_buf[z_idx]);
+
+    
+    wire in_bounds = ({5'd0, tok_px} < SCREEN_W) && ({5'd0, tok_py} < SCREEN_H);
+
+    
+    wire [18:0] calc_addr = ({8'd0, tok_py[10:0]} * SCREEN_W[18:0]) +
+                             {8'd0, tok_px[10:0]};
+
+    
+    
+    localparam ST_IDLE  = 1'b0;
+    localparam ST_WRITE = 1'b1;
+
+    reg        state;
+    reg [31:0] latch_color;
+    reg [31:0] latch_z;
+    reg [18:0] latch_addr;
+    reg [5:0]  latch_zidx;
+    integer zi;
+
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            state               <= ST_IDLE;
+            frag_ready          <= 1'b1;
+            pixel_write         <= 1'b0;
+            fragments_written   <= 16'd0;
+            fragments_discarded <= 16'd0;
+            for (zi = 0; zi < 64; zi = zi + 1)
+                z_buf[zi] <= 32'hFFFFFFFF;
+        end else begin
+            pixel_write <= 1'b0;
+
+            case (state)
+                ST_IDLE: begin
+                    frag_ready <= 1'b1;
+                    if (frag_valid) begin
+                        if (tok_valid & in_bounds & z_pass) begin
+                            
+                            frag_ready  <= 1'b0;
+                            latch_color <= tok_color;
+                            latch_z     <= tok_z;
+                            latch_addr  <= calc_addr;
+                            latch_zidx  <= z_idx;
+                            state       <= ST_WRITE;
+                        end else begin
+                            
+                            fragments_discarded <= fragments_discarded + 16'd1;
+                            state <= ST_IDLE;
+                        end
+                    end
+                end
+
+                ST_WRITE: begin
+                    
+                    pixel_color              <= latch_color;
+                    pixel_addr               <= latch_addr;
+                    pixel_write              <= 1'b1;
+                    z_buf[latch_zidx]        <= latch_z;
+                    fragments_written        <= fragments_written + 16'd1;
+                    frag_ready               <= 1'b1;
+                    state                    <= ST_IDLE;
+                end
+
+                default: state <= ST_IDLE;
+            endcase
+        end
+    end
+
+endmodule
