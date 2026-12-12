@@ -1,0 +1,3 @@
+PASS JPEG 1280x720, 12288 bits, NGP1 CRC valid: /tmp/cubo_rc_test.jpg
+PASS JPEG 1280x720, 12288 bits, NGP1 CRC valid: /tmp/escena_b_rc_test.jpeg
+PASS intentional bad CRC JPEG: all 12288 bits preserved, rejected by independent CRC validation

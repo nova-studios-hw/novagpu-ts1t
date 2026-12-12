@@ -1,0 +1,44 @@
+Fitter Status : Successful - Fri Dec 11 22:59:04 2026
+Quartus Prime Version : 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
+Revision Name : lane
+Top-level Entity Name : lane
+Family : Cyclone 10 LP
+Device : 10CL120ZF484I8G
+Timing Models : Final
+Total logic elements : 86,562 / 119,088 ( 73 % )
+    Total combinational functions : 67,027 / 119,088 ( 56 % )
+    Dedicated logic registers : 48,157 / 119,088 ( 40 % )
+Total registers : 48157
+Total pins : 63 / 278 ( 23 % )
+Total virtual pins : 0
+Total memory bits : 2,779,072 / 3,981,312 ( 70 % )
+Embedded Multiplier 9-bit elements : 212 / 576 ( 37 % )
+Total PLLs : 0 / 4 ( 0 % )
+
+; M9Ks                                        ; 360 / 432 ( 83 % )             ;
+Slow 1000mV 100C Model Setup 'input_clk' = 0.562 ns, TNS 0.000 ns
+Slow 1000mV 100C Model Setup 'output_clk' = 7.974 ns, TNS 0.000 ns
+Slow 1000mV 100C Model Hold 'input_clk' = 0.220 ns, TNS 0.000 ns
+Slow 1000mV 100C Model Hold 'output_clk' = 0.792 ns, TNS 0.000 ns
+Slow 1000mV 100C Model Recovery 'input_clk' = 6.628 ns, TNS 0.000 ns
+Slow 1000mV 100C Model Removal 'input_clk' = 3.601 ns, TNS 0.000 ns
+Slow 1000mV 100C Model Minimum Pulse Width 'input_clk' = 6.119 ns, TNS 0.000 ns
+Slow 1000mV 100C Model Minimum Pulse Width 'output_clk' = 6.617 ns, TNS 0.000 ns
+Slow 1000mV -40C Model Setup 'input_clk' = 1.596 ns, TNS 0.000 ns
+Slow 1000mV -40C Model Setup 'output_clk' = 7.934 ns, TNS 0.000 ns
+Slow 1000mV -40C Model Hold 'input_clk' = 0.363 ns, TNS 0.000 ns
+Slow 1000mV -40C Model Hold 'output_clk' = 0.703 ns, TNS 0.000 ns
+Slow 1000mV -40C Model Recovery 'input_clk' = 7.048 ns, TNS 0.000 ns
+Slow 1000mV -40C Model Removal 'input_clk' = 3.363 ns, TNS 0.000 ns
+Slow 1000mV -40C Model Minimum Pulse Width 'input_clk' = 6.076 ns, TNS 0.000 ns
+Slow 1000mV -40C Model Minimum Pulse Width 'output_clk' = 6.658 ns, TNS 0.000 ns
+Fast 1000mV -40C Model Setup 'input_clk' = 6.365 ns, TNS 0.000 ns
+Fast 1000mV -40C Model Setup 'output_clk' = 10.271 ns, TNS 0.000 ns
+Fast 1000mV -40C Model Hold 'input_clk' = 0.190 ns, TNS 0.000 ns
+Fast 1000mV -40C Model Hold 'output_clk' = 0.358 ns, TNS 0.000 ns
+Fast 1000mV -40C Model Recovery 'input_clk' = 9.515 ns, TNS 0.000 ns
+Fast 1000mV -40C Model Removal 'input_clk' = 1.964 ns, TNS 0.000 ns
+Fast 1000mV -40C Model Minimum Pulse Width 'input_clk' = 6.049 ns, TNS 0.000 ns
+Fast 1000mV -40C Model Minimum Pulse Width 'output_clk' = 6.565 ns, TNS 0.000 ns
+SHA256 lane.sof 755c660b2f2509feb5106658ee51c1271636a0fa5c87640033f50ef0d019d26e
+FPS fisicos pendientes de prueba del propietario.

@@ -1,0 +1,5 @@
+PASS model reset phase=0 complete_pin_frames=13 pixels=11980800 swaps=3 first_bad=none accepts=5 rejects=2 commits=4
+PASS model reset phase=203251 complete_pin_frames=13 pixels=11980800 swaps=3 first_bad=none accepts=10 rejects=2 commits=9
+PASS model reset phase=1196327 complete_pin_frames=13 pixels=11980800 swaps=3 first_bad=none accepts=5 rejects=2 commits=5
+PASS model reset phase=1204513 complete_pin_frames=13 pixels=11980800 swaps=3 first_bad=none accepts=5 rejects=2 commits=5
+PASS autonomous scan, 720p timing, two banks, input interruption, CRC and reacquisition (C++ model ONLY)

@@ -1,0 +1,2 @@
+PASS driver packet, CRC, boundary and all 23 data rows
+../tests/tb_scene.v:26: $finish called at 246090000 (1ps)

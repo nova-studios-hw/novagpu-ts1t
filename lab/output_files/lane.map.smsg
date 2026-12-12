@@ -1,0 +1,11 @@
+Warning (10268): Verilog HDL information at nova_v1_host_control.v(100): always construct contains both blocking and non-blocking assignments File: D:/NovaGPU_TS1T_1_0/rtl/nova_v1_host_control.v Line: 100
+Info (10281): Verilog HDL Declaration information at nova_v1_stage10_recip_pipe.v(73): object "mul_q30" differs only in case from object "MUL_Q30" in the same scope File: D:/NovaGPU_TS1T_1_0/rtl/nova_v1_stage10_recip_pipe.v Line: 73
+Info (10281): Verilog HDL Declaration information at nova_v1_stage8_fb_writer.v(14): object "idle" differs only in case from object "IDLE" in the same scope File: D:/NovaGPU_TS1T_1_0/rtl/nova_v1_stage8_fb_writer.v Line: 14
+Info (10281): Verilog HDL Declaration information at nova_v1_stage8_hclip.v(18): object "DELTA" differs only in case from object "delta" in the same scope File: D:/NovaGPU_TS1T_1_0/rtl/nova_v1_stage8_hclip.v Line: 18
+Info (10281): Verilog HDL Declaration information at nova_v1_stage8_uv_tile.v(23): object "idle" differs only in case from object "IDLE" in the same scope File: D:/NovaGPU_TS1T_1_0/rtl/nova_v1_stage8_uv_tile.v Line: 23
+Info (10281): Verilog HDL Declaration information at nova_v1_ttu_scene_compact.v(80): object "DOT_ACC" differs only in case from object "dot_acc" in the same scope File: D:/NovaGPU_TS1T_1_0/rtl/nova_v1_ttu_scene_compact.v Line: 80
+Info (10281): Verilog HDL Declaration information at nova_v1_ttu_scene_compact.v(82): object "MUL_A" differs only in case from object "mul_a" in the same scope File: D:/NovaGPU_TS1T_1_0/rtl/nova_v1_ttu_scene_compact.v Line: 82
+Info (10281): Verilog HDL Declaration information at nova_v1_ttu_scene_compact.v(82): object "MUL_B" differs only in case from object "mul_b" in the same scope File: D:/NovaGPU_TS1T_1_0/rtl/nova_v1_ttu_scene_compact.v Line: 82
+Info (10281): Verilog HDL Declaration information at lane.v(31): object "POSE" differs only in case from object "pose" in the same scope File: D:/NovaGPU_TS1T_1_0/lab/lane.v Line: 31
+Warning (10268): Verilog HDL information at afa.v(127): always construct contains both blocking and non-blocking assignments File: D:/NovaGPU_TS1T_1_0/rtl/afa.v Line: 127
+Info (10281): Verilog HDL Declaration information at mvu_interpolate.v(12): object "SIDE" differs only in case from object "side" in the same scope File: D:/NovaGPU_TS1T_1_0/rtl/mvu_interpolate.v Line: 12

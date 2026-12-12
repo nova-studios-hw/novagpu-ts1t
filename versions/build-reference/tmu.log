@@ -1,0 +1,2 @@
+PASS TMU collision, ordered pair and timeout
+../tests/tb_tmu.v:15: $finish called at 290000 (1ps)

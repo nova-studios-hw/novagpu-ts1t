@@ -1,0 +1,1 @@
+RC1: modelos y pruebas de software ejecutados. HDL, Quartus, TimeQuest y FPGA pendientes. No hay SOF nuevo. El SOF de referencia no incorpora los cambios.

@@ -1,0 +1,2 @@
+PASS 32768 reconstructed receiver pixels, boundary and thresholds
+../tests/tb_filter.v:17: $finish called at 665660000 (1ps)

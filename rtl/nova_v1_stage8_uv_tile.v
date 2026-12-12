@@ -4,7 +4,7 @@
 // Stage9 serialized every pixel behind three 96-bit iterative divisions.
 // The tile Z/color storage is now updated by a registered pixel-commit path.
 // Framebuffer export remains a separate bottleneck (one pixel/handshake).
-module nova_v1_stage8_uv_tile(
+module nova_v1_stage8_uv_tile #(parameter REGISTERED_SHADOW=0)(
  output wire [10:0] shadow_x,output wire [9:0] shadow_y,
  input wire clk,rst_n,
  input wire profile_standard,
@@ -30,6 +30,13 @@ module nova_v1_stage8_uv_tile(
  reg [3:0] state;
  reg [7:0] idx;
  reg [8:0] issued,completed;
+ // A true flag is sampled only inside DRAIN after the final issue.
+ // No new fragment can be issued while draining.
+ reg drained_q;
+ always @(posedge clk or negedge rst_n)begin
+  if(!rst_n)drained_q<=0;
+  else drained_q<=(state==DRAIN) && (completed==issued&&!tpre_valid&&!t0_valid&&!t1_valid&&!t2_valid&&!t3_valid);
+ end
  reg [3:0] sample_x,sample_y,bbox_x0,bbox_x1,bbox_y1;
  reg [5:0] tx,ty;
  reg profile;
@@ -194,8 +201,8 @@ module nova_v1_stage8_uv_tile(
   assign export_group_z_next[group_i]=idx[7]?
       z_high_group[16*next_export_low+:16]:z_low_group[16*next_export_low+:16];
  end endgenerate
- assign pixel_color=export_color_q;
- assign pixel_z=export_z_q;
+ assign pixel_color=export_group_q[idx[6:4]];
+ assign pixel_z=export_group_z_q[idx[6:4]];
  assign pixel_last=(idx==8'hff);
  always @(posedge clk or negedge rst_n)begin
   if(!rst_n)begin
@@ -229,7 +236,7 @@ module nova_v1_stage8_uv_tile(
     tpre_texaddr<=texaddr;
     tpre_checker<=checker_color;
     tpre_base<=active[423:408];
-    tpre_shadow<=active_ground&&shadow_enable&&shadow_hit;
+    tpre_shadow<=active_ground&&shadow_enable&&(REGISTERED_SHADOW || shadow_hit);
     if(coverage_flag&&!degen&&in_render_bounds)
      fragments_tested<=fragments_tested+1'b1;
    end
@@ -241,7 +248,7 @@ module nova_v1_stage8_uv_tile(
     t0_covered<=tpre_covered;
     t0_texel<=texvalid[tpre_texaddr]?texmem[tpre_texaddr]:tpre_checker;
     t0_base<=tpre_base;
-    t0_shadow<=tpre_shadow;
+    t0_shadow<=tpre_shadow && (!REGISTERED_SHADOW || shadow_hit);
    end
    if(t0_valid)begin
     t1_idx<=t0_idx;t1_z<=t0_z;t1_old_z<=t0_old_z;
@@ -271,8 +278,10 @@ module nova_v1_stage8_uv_tile(
      idx<=0;state<=CLEAR;
     end
     CLEAR:begin
-     colmem[idx]<=0;zmem[idx]<=16'hffff;
-     if(idx==8'hff)begin idx<=0;state<=READY;end
+     for(k=0;k<16;k=k+1)begin
+      colmem[{k[3:0],idx[3:0]}]<=0;zmem[{k[3:0],idx[3:0]}]<=16'hffff;
+     end
+     if(idx==8'h0f)begin idx<=0;state<=READY;end
      else idx<=idx+1'b1;
     end
     READY:if(tri_valid&&tri_ready)begin
@@ -300,7 +309,7 @@ module nova_v1_stage8_uv_tile(
        else sample_y<=sample_y+1'b1;
      end else sample_x<=sample_x+1'b1;
     end
-    DRAIN:if(completed==issued&&!tpre_valid&&!t0_valid&&!t1_valid&&!t2_valid&&!t3_valid)
+    DRAIN:if(drained_q)
      state<=READY;
     // The tile writes have fully drained before these captures. No bank
     // register changes while its 128 pixels are being exported.
@@ -319,7 +328,7 @@ module nova_v1_stage8_uv_tile(
       export_group_q[bank_i]<=export_group_data[bank_i];
       export_group_z_q[bank_i]<=export_group_z_data[bank_i];
      end
-     state<=EXPORT_PREP;
+     state<=EXPORT;
     end
     EXPORT_PREP:begin
      export_color_q<=export_group_q[idx[6:4]];
@@ -337,7 +346,7 @@ module nova_v1_stage8_uv_tile(
        export_group_z_q[bank_i]<=export_group_z_next[bank_i];
       end
       idx<=idx+1'b1;
-      state<=EXPORT_PREP;
+      state<=EXPORT;
      end
     end
     default:state<=IDLE;

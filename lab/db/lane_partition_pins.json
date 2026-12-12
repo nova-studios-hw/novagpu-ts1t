@@ -1,0 +1,157 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "clk_o",
+					"strict" : false
+				},
+				{
+					"name" : "vs_out",
+					"strict" : false
+				},
+				{
+					"name" : "hs_out",
+					"strict" : false
+				},
+				{
+					"name" : "de_out",
+					"strict" : false
+				},
+				{
+					"name" : "r_out[0]",
+					"strict" : false
+				},
+				{
+					"name" : "r_out[1]",
+					"strict" : false
+				},
+				{
+					"name" : "r_out[2]",
+					"strict" : false
+				},
+				{
+					"name" : "r_out[3]",
+					"strict" : false
+				},
+				{
+					"name" : "r_out[4]",
+					"strict" : false
+				},
+				{
+					"name" : "r_out[5]",
+					"strict" : false
+				},
+				{
+					"name" : "r_out[6]",
+					"strict" : false
+				},
+				{
+					"name" : "r_out[7]",
+					"strict" : false
+				},
+				{
+					"name" : "g_out[0]",
+					"strict" : false
+				},
+				{
+					"name" : "g_out[1]",
+					"strict" : false
+				},
+				{
+					"name" : "g_out[2]",
+					"strict" : false
+				},
+				{
+					"name" : "g_out[3]",
+					"strict" : false
+				},
+				{
+					"name" : "g_out[4]",
+					"strict" : false
+				},
+				{
+					"name" : "g_out[5]",
+					"strict" : false
+				},
+				{
+					"name" : "g_out[6]",
+					"strict" : false
+				},
+				{
+					"name" : "g_out[7]",
+					"strict" : false
+				},
+				{
+					"name" : "b_out[0]",
+					"strict" : false
+				},
+				{
+					"name" : "b_out[1]",
+					"strict" : false
+				},
+				{
+					"name" : "b_out[2]",
+					"strict" : false
+				},
+				{
+					"name" : "b_out[3]",
+					"strict" : false
+				},
+				{
+					"name" : "b_out[4]",
+					"strict" : false
+				},
+				{
+					"name" : "b_out[5]",
+					"strict" : false
+				},
+				{
+					"name" : "b_out[6]",
+					"strict" : false
+				},
+				{
+					"name" : "b_out[7]",
+					"strict" : false
+				},
+				{
+					"name" : "led[0]",
+					"strict" : false
+				},
+				{
+					"name" : "led[1]",
+					"strict" : false
+				},
+				{
+					"name" : "led[2]",
+					"strict" : false
+				},
+				{
+					"name" : "clk",
+					"strict" : false
+				},
+				{
+					"name" : "reset_n",
+					"strict" : false
+				},
+				{
+					"name" : "de_in",
+					"strict" : false
+				},
+				{
+					"name" : "vs_in",
+					"strict" : false
+				},
+				{
+					"name" : "r_in[7]",
+					"strict" : false
+				},
+				{
+					"name" : "enable_in[0]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

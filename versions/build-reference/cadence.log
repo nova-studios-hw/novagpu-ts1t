@@ -1,0 +1,6 @@
+progress cycles=     500000 state= 9 active=0 pending=1 triangles=          0 writes=          0
+progress cycles=    1000000 state=10 active=0 pending=1 triangles=          0 writes=          0
+progress cycles=    1500000 state= 9 active=1 pending=0 triangles=         14 writes=      21660
+progress cycles=    2000000 state= 9 active=1 pending=0 triangles=         14 writes=     197888
+PASS host scene: triangles=         14 TTU=         12 texture=        256 writes=     307200 colored=      85144 shadow fragments=       4309 cycles=    916069
+../tests/tb_host_frame.v:37: $finish called at 22520785000 (1ps)

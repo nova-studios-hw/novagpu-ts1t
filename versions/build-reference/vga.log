@@ -1,0 +1,2 @@
+PASS VGA 640x480 800x525, sync widths and full active raster
+../tests/tb_vga.v:17: $finish called at 4200030000 (1ps)

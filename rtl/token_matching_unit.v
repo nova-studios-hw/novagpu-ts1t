@@ -66,12 +66,15 @@ module token_matching_unit #(
     reg [TO_BITS-1:0]     slot_timer [0:NUM_SETS-1];
 
     
-    reg [TAG_WIDTH-1:0] occ_cnt;
-    assign occupancy = occ_cnt;
+    integer occ_index;
+    reg [TAG_WIDTH-1:0] used;
+    always @* begin
+        used = 0;
+        for (occ_index=0; occ_index<NUM_SETS; occ_index=occ_index+1)
+            used = used + slot_valid[occ_index];
+    end
+    assign occupancy = used;
 
-    
-    
-    
     reg [TAG_WIDTH-1:0]   in_tag_r;
     reg [DATA_WIDTH-1:0]  in_data_r;
     reg                   in_valid_r;
@@ -79,7 +82,9 @@ module token_matching_unit #(
     
     
     
-    assign in_ready = (occ_cnt < (NUM_SETS - 1));
+    wire [SET_BITS-1:0] offered = in_tag[SET_BITS-1:0];
+    assign in_ready = rst_n && !in_valid_r &&
+                      (!slot_valid[offered] || slot_tag[offered] == in_tag);
 
     
     wire [SET_BITS-1:0] set_idx = in_tag_r[SET_BITS-1:0];
@@ -95,7 +100,6 @@ module token_matching_unit #(
 
     always @(posedge clk or negedge rst_n) begin
         if (!rst_n) begin
-            occ_cnt    <= {TAG_WIDTH{1'b0}};
             scan_ptr   <= {SET_BITS{1'b0}};
             fire_valid   <= 1'b0;
             fire_tag     <= {TAG_WIDTH{1'b0}};
@@ -130,27 +134,22 @@ module token_matching_unit #(
                     fire_data_b            <= in_data_r;           
                     slot_valid[set_idx]    <= 1'b0;
                     slot_timer[set_idx]    <= {TO_BITS{1'b0}};
-                    if (occ_cnt > {TAG_WIDTH{1'b0}})
-                        occ_cnt <= occ_cnt - {{(TAG_WIDTH-1){1'b0}}, 1'b1};
                 end else if (slot_empty) begin
                     
                     slot_valid[set_idx]   <= 1'b1;
                     slot_tag[set_idx]     <= in_tag_r;
                     slot_data[set_idx]    <= in_data_r;
                     slot_timer[set_idx]   <= {TO_BITS{1'b0}};
-                    occ_cnt               <= occ_cnt + {{(TAG_WIDTH-1){1'b0}}, 1'b1};
                 end
                 
             end
 
             
-            if (slot_valid[scan_ptr] &&
+            if (slot_valid[scan_ptr] && !(in_valid && in_ready && offered == scan_ptr) &&
                 !(in_valid_r && (scan_ptr == set_idx) && slot_match)) begin
                 if (slot_timer[scan_ptr] >= TIMEOUT[TO_BITS-1:0]) begin
                     slot_valid[scan_ptr] <= 1'b0;
                     slot_timer[scan_ptr] <= {TO_BITS{1'b0}};
-                    if (occ_cnt > {TAG_WIDTH{1'b0}})
-                        occ_cnt <= occ_cnt - {{(TAG_WIDTH-1){1'b0}}, 1'b1};
                 end else begin
                     slot_timer[scan_ptr] <= slot_timer[scan_ptr] +
                                             {{(TO_BITS-1){1'b0}}, 1'b1};

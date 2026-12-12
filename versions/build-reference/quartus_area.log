@@ -1,0 +1,1087 @@
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+Info: *******************************************************************
+Info: Running Quartus Prime Shell
+    Info: Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
+    Info: Copyright (C) 2025  Altera Corporation. All rights reserved.
+    Info: Your use of Altera Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Altera Program License 
+    Info: Subscription Agreement, the Altera Quartus Prime License Agreement,
+    Info: the Altera IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Altera and sold by Altera or its authorized distributors.  Please
+    Info: refer to the Altera Software License Subscription Agreements 
+    Info: on the Quartus Prime software download page.
+    Info: Processing started: Fri Dec 11 22:32:16 2026
+Info: Command: quartus_sh --flow compile lane
+Info: Quartus(args): compile lane
+Info: Project Name = C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane
+Info: Revision Name = lane
+Info: *******************************************************************
+Info: Running Quartus Prime Analysis & Synthesis
+    Info: Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
+    Info: Processing started: Fri Dec 11 22:32:18 2026
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off lane -c lane
+Info (20032): Parallel compilation is enabled and will use up to 2 processors
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/neon_fp32_v076.v
+    Info (12023): Found entity 1: neon_fp32_v076 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/neon_fp32_v076.v Line: 5
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_v1_async_pixel_fifo.v
+    Info (12023): Found entity 1: nova_v1_async_pixel_fifo File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_async_pixel_fifo.v Line: 7
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_v1_axilite_to_mmio.v
+    Info (12023): Found entity 1: nova_v1_axilite_to_mmio File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_axilite_to_mmio.v Line: 6
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_v1_fp32_mvp3.v
+    Info (12023): Found entity 1: nova_v1_fp32_mvp3 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_fp32_mvp3.v Line: 6
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_v1_gray_counter_cdc.v
+    Info (12023): Found entity 1: nova_v1_gray_counter_cdc File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_gray_counter_cdc.v Line: 5
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_v1_host_control.v
+    Info (12023): Found entity 1: nova_v1_host_control File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_host_control.v Line: 8
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_v1_mem_fabric3.v
+    Info (12023): Found entity 1: nova_v1_mem_fabric3 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_mem_fabric3.v Line: 5
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_v1_mpe_prefetch.v
+    Info (12023): Found entity 1: nova_v1_mpe_prefetch File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_mpe_prefetch.v Line: 8
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_v1_neon_simd128.v
+    Info (12023): Found entity 1: nova_v1_neon_simd128 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_neon_simd128.v Line: 7
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_v1_scanout_stream.v
+    Info (12023): Found entity 1: nova_v1_scanout_stream File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_scanout_stream.v Line: 10
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_v1_stage10_recip_pipe.v
+    Info (12023): Found entity 1: nova_v1_stage10_recip_pipe File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 11
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_v1_stage10_scan_scaler.v
+    Info (12023): Found entity 1: nova_v1_stage10_scan_scaler File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_scan_scaler.v Line: 8
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_v1_stage10_uv_pipe.v
+    Info (12023): Found entity 1: nova_v1_stage10_uv_pipe File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 12
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_v1_stage8_binner.v
+    Info (12023): Found entity 1: nova_v1_stage8_binner File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_binner.v Line: 7
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_v1_stage8_fb_writer.v
+    Info (12023): Found entity 1: nova_v1_stage8_fb_writer File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_fb_writer.v Line: 5
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_v1_stage8_hclip.v
+    Info (12023): Found entity 1: nova_v1_stage8_hclip File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_hclip.v Line: 8
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_v1_stage8_project.v
+    Info (12023): Found entity 1: nova_v1_stage8_project File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_project.v Line: 7
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_v1_stage8_render_core.v
+    Info (12023): Found entity 1: nova_v1_stage8_render_core File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_render_core.v Line: 11
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_v1_stage8_uv_tile.v
+    Info (12023): Found entity 1: nova_v1_stage8_uv_tile File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_uv_tile.v Line: 7
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_v1_stage9_divider.v
+    Info (12023): Found entity 1: nova_v1_stage9_divider File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage9_divider.v Line: 7
+Info (12021): Found 2 design units, including 2 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_v1_ttu_scene_compact.v
+    Info (12023): Found entity 1: nova_v1_mul64_serial File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_ttu_scene_compact.v Line: 5
+    Info (12023): Found entity 2: nova_v1_ttu_scene_compact File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_ttu_scene_compact.v Line: 62
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_v1_video_axis.v
+    Info (12023): Found entity 1: nova_v1_video_axis File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_video_axis.v Line: 5
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_v1_video_port_mux.v
+    Info (12023): Found entity 1: nova_v1_video_port_mux File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_video_port_mux.v Line: 7
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_v1_video_timing.v
+    Info (12023): Found entity 1: nova_v1_video_timing File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_video_timing.v Line: 10
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/novagpu.v
+    Info (12023): Found entity 1: novagpu File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/novagpu.v Line: 6
+Info (12021): Found 1 design units, including 1 entities, in source file lane.v
+    Info (12023): Found entity 1: lane File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 2
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/pva_color_v05.v
+    Info (12023): Found entity 1: pva_color_v05 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/pva_color_v05.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/token_matching_unit.v
+    Info (12023): Found entity 1: token_matching_unit File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/token_matching_unit.v Line: 36
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/afa.v
+    Info (12023): Found entity 1: afa File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/afa.v Line: 37
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/budget_controller.v
+    Info (12023): Found entity 1: budget_controller File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/budget_controller.v Line: 11
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/gia_predictor.v
+    Info (12023): Found entity 1: gia_predictor File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/gia_predictor.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nexus_cache.v
+    Info (12023): Found entity 1: nexus_cache File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nexus_cache.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/cube_shadow_bvh.v
+    Info (12023): Found entity 1: cube_shadow_bvh File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/cube_shadow_bvh.v Line: 2
+Info (12021): Found 4 design units, including 4 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/shader_cluster.v
+    Info (12023): Found entity 1: regfile File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/shader_cluster.v Line: 33
+    Info (12023): Found entity 2: warp_scheduler File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/shader_cluster.v Line: 64
+    Info (12023): Found entity 3: exec_unit File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/shader_cluster.v Line: 96
+    Info (12023): Found entity 4: shader_cluster File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/shader_cluster.v Line: 172
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/mvu_interpolate.v
+    Info (12023): Found entity 1: mvu_interpolate File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/mvu_interpolate.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_shadow_visibility.v
+    Info (12023): Found entity 1: nova_shadow_visibility File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_visibility.v Line: 5
+Info (12021): Found 1 design units, including 1 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_scene_link.v
+    Info (12023): Found entity 1: nova_scene_link File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_scene_link.v Line: 4
+Info (12021): Found 2 design units, including 2 entities, in source file /users/jostin/onedrive/documents/chatgpt/novagpu/etapa19/rtl/nova_shadow_filter.v
+    Info (12023): Found entity 1: nova_shadow_filter File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_filter.v Line: 4
+    Info (12023): Found entity 2: nova_alpha_ram File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_filter.v Line: 57
+Info (12127): Elaborating entity "lane" for the top level hierarchy
+Warning (10036): Verilog HDL or VHDL warning at lane.v(73): object "world" assigned a value but never read File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 73
+Warning (10036): Verilog HDL or VHDL warning at lane.v(256): object "last_render_cycles" assigned a value but never read File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 256
+Warning (10270): Verilog HDL Case Statement warning at lane.v(31): incomplete case statement has no default case item File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 31
+Warning (10270): Verilog HDL Case Statement warning at lane.v(35): incomplete case statement has no default case item File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 35
+Warning (10230): Verilog HDL assignment warning at lane.v(353): truncated value with size 32 to match size of target (2) File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 353
+Warning (10230): Verilog HDL assignment warning at lane.v(357): truncated value with size 32 to match size of target (2) File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 357
+Warning (10230): Verilog HDL assignment warning at lane.v(363): truncated value with size 32 to match size of target (8) File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 363
+Warning (10230): Verilog HDL assignment warning at lane.v(364): truncated value with size 32 to match size of target (8) File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 364
+Warning (10230): Verilog HDL assignment warning at lane.v(365): truncated value with size 32 to match size of target (8) File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 365
+Info (10264): Verilog HDL Case Statement information at lane.v(381): all case item expressions in this case statement are onehot File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 381
+Warning (10030): Net "poses.data_a" at lane.v(23) has no driver or initial value, using a default initial value '0' File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 23
+Warning (10030): Net "poses.waddr_a" at lane.v(23) has no driver or initial value, using a default initial value '0' File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 23
+Warning (10030): Net "coordinates_rom.data_a" at lane.v(147) has no driver or initial value, using a default initial value '0' File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 147
+Warning (10030): Net "coordinates_rom.waddr_a" at lane.v(147) has no driver or initial value, using a default initial value '0' File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 147
+Warning (10030): Net "poses.we_a" at lane.v(23) has no driver or initial value, using a default initial value '0' File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 23
+Warning (10030): Net "coordinates_rom.we_a" at lane.v(147) has no driver or initial value, using a default initial value '0' File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 147
+Info (12128): Elaborating entity "nova_scene_link" for hierarchy "nova_scene_link:host_link" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 51
+Info (12128): Elaborating entity "token_matching_unit" for hierarchy "token_matching_unit:matcher" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 72
+Warning (10240): Verilog HDL Always Construct warning at token_matching_unit.v(101): inferring latch(es) for variable "i", which holds its previous value in one or more paths through the always construct File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/token_matching_unit.v Line: 101
+Info (12128): Elaborating entity "gia_predictor" for hierarchy "gia_predictor:geometry_prediction" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 107
+Warning (10230): Verilog HDL assignment warning at gia_predictor.v(30): truncated value with size 32 to match size of target (19) File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/gia_predictor.v Line: 30
+Info (12128): Elaborating entity "afa" for hierarchy "afa:wave" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 122
+Warning (10030): Net "wave_lut.data_a" at afa.v(75) has no driver or initial value, using a default initial value '0' File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/afa.v Line: 75
+Warning (10030): Net "wave_lut.waddr_a" at afa.v(75) has no driver or initial value, using a default initial value '0' File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/afa.v Line: 75
+Warning (10030): Net "wave_lut.we_a" at afa.v(75) has no driver or initial value, using a default initial value '0' File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/afa.v Line: 75
+Info (12128): Elaborating entity "budget_controller" for hierarchy "budget_controller:ray_budget" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 130
+Info (12128): Elaborating entity "nova_v1_mpe_prefetch" for hierarchy "nova_v1_mpe_prefetch:coordinates" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 141
+Info (12128): Elaborating entity "nexus_cache" for hierarchy "nexus_cache:coord_cache" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 146
+Info (12128): Elaborating entity "nova_shadow_visibility" for hierarchy "nova_shadow_visibility:rt" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 160
+Warning (10230): Verilog HDL assignment warning at nova_shadow_visibility.v(36): truncated value with size 32 to match size of target (16) File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_visibility.v Line: 36
+Warning (10230): Verilog HDL assignment warning at nova_shadow_visibility.v(40): truncated value with size 32 to match size of target (16) File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_visibility.v Line: 40
+Warning (10230): Verilog HDL assignment warning at nova_shadow_visibility.v(57): truncated value with size 32 to match size of target (6) File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_visibility.v Line: 57
+Info (12128): Elaborating entity "cube_shadow_bvh" for hierarchy "cube_shadow_bvh:bounds" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 165
+Info (12128): Elaborating entity "shader_cluster" for hierarchy "shader_cluster:material_shader" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 176
+Info (10008): Verilog HDL or VHDL information: EDA Netlist Writer cannot regroup multidimensional array "mvp" into its bus
+Info (12128): Elaborating entity "warp_scheduler" for hierarchy "shader_cluster:material_shader|warp_scheduler:u_sched" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/shader_cluster.v Line: 224
+Info (12128): Elaborating entity "exec_unit" for hierarchy "shader_cluster:material_shader|exec_unit:u_exec" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/shader_cluster.v Line: 237
+Info (12128): Elaborating entity "nova_shadow_filter" for hierarchy "nova_shadow_filter:filter480" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 193
+Info (12128): Elaborating entity "nova_alpha_ram" for hierarchy "nova_shadow_filter:filter480|nova_alpha_ram:r00" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_filter.v Line: 17
+Info (12128): Elaborating entity "mvu_interpolate" for hierarchy "mvu_interpolate:shadow_midpoint" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 198
+Warning (10230): Verilog HDL assignment warning at mvu_interpolate.v(89): truncated value with size 32 to match size of target (6) File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/mvu_interpolate.v Line: 89
+Warning (10230): Verilog HDL assignment warning at mvu_interpolate.v(119): truncated value with size 32 to match size of target (6) File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/mvu_interpolate.v Line: 119
+Info (12128): Elaborating entity "nova_v1_stage8_render_core" for hierarchy "nova_v1_stage8_render_core:core" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 216
+Warning (10036): Verilog HDL or VHDL warning at nova_v1_stage8_render_core.v(62): object "back_base" assigned a value but never read File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_render_core.v Line: 62
+Info (12128): Elaborating entity "nova_v1_fp32_mvp3" for hierarchy "nova_v1_stage8_render_core:core|nova_v1_fp32_mvp3:mvp" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_render_core.v Line: 107
+Info (12128): Elaborating entity "neon_fp32_v076" for hierarchy "nova_v1_stage8_render_core:core|nova_v1_fp32_mvp3:mvp|neon_fp32_v076:unit_fp32" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_fp32_mvp3.v Line: 29
+Info (12128): Elaborating entity "nova_v1_stage8_hclip" for hierarchy "nova_v1_stage8_render_core:core|nova_v1_stage8_hclip:clipper" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_render_core.v Line: 147
+Info (12128): Elaborating entity "nova_v1_stage9_divider" for hierarchy "nova_v1_stage8_render_core:core|nova_v1_stage8_hclip:clipper|nova_v1_stage9_divider:ratio" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_hclip.v Line: 61
+Warning (10230): Verilog HDL assignment warning at nova_v1_stage9_divider.v(45): truncated value with size 32 to match size of target (7) File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage9_divider.v Line: 45
+Info (12128): Elaborating entity "nova_v1_stage8_project" for hierarchy "nova_v1_stage8_render_core:core|nova_v1_stage8_project:projector" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_render_core.v Line: 154
+Info (12128): Elaborating entity "nova_v1_stage8_binner" for hierarchy "nova_v1_stage8_render_core:core|nova_v1_stage8_binner:binner" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_render_core.v Line: 170
+Info (12128): Elaborating entity "nova_v1_stage8_uv_tile" for hierarchy "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_render_core.v Line: 186
+Warning (10036): Verilog HDL or VHDL warning at nova_v1_stage8_uv_tile.v(45): object "export_color_q" assigned a value but never read File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_uv_tile.v Line: 45
+Warning (10036): Verilog HDL or VHDL warning at nova_v1_stage8_uv_tile.v(45): object "export_z_q" assigned a value but never read File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_uv_tile.v Line: 45
+Warning (10230): Verilog HDL assignment warning at nova_v1_stage8_uv_tile.v(150): truncated value with size 10 to match size of target (9) File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_uv_tile.v Line: 150
+Info (12128): Elaborating entity "nova_v1_stage10_uv_pipe" for hierarchy "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_uv_tile.v Line: 73
+Warning (10230): Verilog HDL assignment warning at nova_v1_stage10_uv_pipe.v(321): truncated value with size 10 to match size of target (6) File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 321
+Warning (10230): Verilog HDL assignment warning at nova_v1_stage10_uv_pipe.v(322): truncated value with size 10 to match size of target (6) File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 322
+Warning (10230): Verilog HDL assignment warning at nova_v1_stage10_uv_pipe.v(323): truncated value with size 10 to match size of target (6) File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 323
+Warning (10230): Verilog HDL assignment warning at nova_v1_stage10_uv_pipe.v(482): truncated value with size 34 to match size of target (22) File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 482
+Warning (10230): Verilog HDL assignment warning at nova_v1_stage10_uv_pipe.v(483): truncated value with size 34 to match size of target (22) File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 483
+Info (10264): Verilog HDL Case Statement information at nova_v1_stage10_uv_pipe.v(519): all case item expressions in this case statement are onehot File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 519
+Info (12128): Elaborating entity "nova_v1_stage10_recip_pipe" for hierarchy "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 150
+Info (12128): Elaborating entity "nova_v1_neon_simd128" for hierarchy "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_neon_simd128:neon128" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_uv_tile.v Line: 181
+Info (12128): Elaborating entity "nova_v1_scanout_stream" for hierarchy "nova_v1_stage8_render_core:core|nova_v1_scanout_stream:scanner" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_render_core.v Line: 223
+Warning (10230): Verilog HDL assignment warning at nova_v1_scanout_stream.v(45): truncated value with size 32 to match size of target (11) File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_scanout_stream.v Line: 45
+Warning (10230): Verilog HDL assignment warning at nova_v1_scanout_stream.v(46): truncated value with size 32 to match size of target (10) File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_scanout_stream.v Line: 46
+Warning (10230): Verilog HDL assignment warning at nova_v1_scanout_stream.v(102): truncated value with size 32 to match size of target (10) File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_scanout_stream.v Line: 102
+Info (12128): Elaborating entity "nova_v1_mpe_prefetch" for hierarchy "nova_v1_stage8_render_core:core|nova_v1_mpe_prefetch:mpe_scanner" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_render_core.v Line: 239
+Info (12128): Elaborating entity "nova_v1_mem_fabric3" for hierarchy "nova_v1_stage8_render_core:core|nova_v1_mem_fabric3:fabric" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_render_core.v Line: 254
+Info (10264): Verilog HDL Case Statement information at nova_v1_mem_fabric3.v(29): all case item expressions in this case statement are onehot File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_mem_fabric3.v Line: 29
+Info (12128): Elaborating entity "pva_color_v05" for hierarchy "pva_color_v05:postprocess" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 230
+Info (276014): Found 6 instances of uninferred RAM logic
+    Info (276004): RAM logic "gia_predictor:geometry_prediction|frames" is uninferred due to inappropriate RAM size File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/gia_predictor.v Line: 17
+    Info (276004): RAM logic "gia_predictor:geometry_prediction|scores" is uninferred due to inappropriate RAM size File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/gia_predictor.v Line: 20
+    Info (276004): RAM logic "pva_color_v05:postprocess|Ram0" is uninferred due to inappropriate RAM size File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/pva_color_v05.v Line: 40
+    Info (276004): RAM logic "nova_v1_stage8_render_core:core|nova_v1_stage8_binner:binner|ground_ram" is uninferred due to inappropriate RAM size File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_binner.v Line: 33
+    Info (276007): RAM logic "mvu_interpolate:shadow_midpoint|depth0" is uninferred due to asynchronous read logic File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/mvu_interpolate.v Line: 33
+    Info (276007): RAM logic "mvu_interpolate:shadow_midpoint|depth1" is uninferred due to asynchronous read logic File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/mvu_interpolate.v Line: 33
+Info (19000): Inferred 9 megafunctions from design logic
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "pixels_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 4
+        Info (286033): Parameter WIDTHAD_A set to 20
+        Info (286033): Parameter NUMWORDS_A set to 614400
+        Info (286033): Parameter WIDTH_B set to 4
+        Info (286033): Parameter WIDTHAD_B set to 20
+        Info (286033): Parameter NUMWORDS_B set to 614400
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK0
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter READ_DURING_WRITE_MODE_MIXED_PORTS set to OLD_DATA
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_binner:binner|triangles_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 424
+        Info (286033): Parameter WIDTHAD_A set to 5
+        Info (286033): Parameter NUMWORDS_A set to 24
+        Info (286033): Parameter WIDTH_B set to 424
+        Info (286033): Parameter WIDTHAD_B set to 5
+        Info (286033): Parameter NUMWORDS_B set to 24
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK0
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter RAM_BLOCK_TYPE set to M9K
+        Info (286033): Parameter RDCONTROL_REG_B set to CLOCK0
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "nova_scene_link:host_link|records_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 512
+        Info (286033): Parameter WIDTHAD_A set to 6
+        Info (286033): Parameter NUMWORDS_A set to 64
+        Info (286033): Parameter WIDTH_B set to 512
+        Info (286033): Parameter WIDTHAD_B set to 6
+        Info (286033): Parameter NUMWORDS_B set to 64
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK0
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter RAM_BLOCK_TYPE set to M9K
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "poses_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to ROM
+        Info (286033): Parameter WIDTH_A set to 896
+        Info (286033): Parameter WIDTHAD_A set to 8
+        Info (286033): Parameter NUMWORDS_A set to 256
+        Info (286033): Parameter OUTDATA_REG_A set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_A set to NONE
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter INIT_FILE set to db/lane.ram0_lane_36cef7.hdl.mif
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "nova_shadow_filter:filter480|fine_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 1
+        Info (286033): Parameter WIDTHAD_A set to 15
+        Info (286033): Parameter NUMWORDS_A set to 32768
+        Info (286033): Parameter WIDTH_B set to 1
+        Info (286033): Parameter WIDTHAD_B set to 15
+        Info (286033): Parameter NUMWORDS_B set to 32768
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK0
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter READ_DURING_WRITE_MODE_MIXED_PORTS set to OLD_DATA
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "nova_shadow_filter:filter480|nova_alpha_ram:r10|ram_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 4
+        Info (286033): Parameter WIDTHAD_A set to 10
+        Info (286033): Parameter NUMWORDS_A set to 1024
+        Info (286033): Parameter WIDTH_B set to 4
+        Info (286033): Parameter WIDTHAD_B set to 10
+        Info (286033): Parameter NUMWORDS_B set to 1024
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK0
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter RAM_BLOCK_TYPE set to M9K
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "nova_shadow_filter:filter480|nova_alpha_ram:r11|ram_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 4
+        Info (286033): Parameter WIDTHAD_A set to 10
+        Info (286033): Parameter NUMWORDS_A set to 1024
+        Info (286033): Parameter WIDTH_B set to 4
+        Info (286033): Parameter WIDTHAD_B set to 10
+        Info (286033): Parameter NUMWORDS_B set to 1024
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK0
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter RAM_BLOCK_TYPE set to M9K
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "nova_shadow_filter:filter480|nova_alpha_ram:r00|ram_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 4
+        Info (286033): Parameter WIDTHAD_A set to 10
+        Info (286033): Parameter NUMWORDS_A set to 1024
+        Info (286033): Parameter WIDTH_B set to 4
+        Info (286033): Parameter WIDTHAD_B set to 10
+        Info (286033): Parameter NUMWORDS_B set to 1024
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK0
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter RAM_BLOCK_TYPE set to M9K
+    Info (276029): Inferred altsyncram megafunction from the following design logic: "nova_shadow_filter:filter480|nova_alpha_ram:r01|ram_rtl_0" 
+        Info (286033): Parameter OPERATION_MODE set to DUAL_PORT
+        Info (286033): Parameter WIDTH_A set to 4
+        Info (286033): Parameter WIDTHAD_A set to 10
+        Info (286033): Parameter NUMWORDS_A set to 1024
+        Info (286033): Parameter WIDTH_B set to 4
+        Info (286033): Parameter WIDTHAD_B set to 10
+        Info (286033): Parameter NUMWORDS_B set to 1024
+        Info (286033): Parameter ADDRESS_ACLR_A set to NONE
+        Info (286033): Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info (286033): Parameter ADDRESS_ACLR_B set to NONE
+        Info (286033): Parameter OUTDATA_ACLR_B set to NONE
+        Info (286033): Parameter ADDRESS_REG_B set to CLOCK0
+        Info (286033): Parameter INDATA_ACLR_A set to NONE
+        Info (286033): Parameter WRCONTROL_ACLR_A set to NONE
+        Info (286033): Parameter RAM_BLOCK_TYPE set to M9K
+Info (278001): Inferred 81 megafunctions from design logic
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_shadow_filter:filter480|Mult5" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_filter.v Line: 47
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_shadow_filter:filter480|Mult4" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_filter.v Line: 47
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_shadow_filter:filter480|Mult2" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_filter.v Line: 46
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_shadow_filter:filter480|Mult3" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_filter.v Line: 46
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_shadow_filter:filter480|Mult0" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_filter.v Line: 45
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_shadow_filter:filter480|Mult1" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_filter.v Line: 45
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_project:projector|Mult1" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_project.v Line: 123
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_project:projector|Mult2" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_project.v Line: 124
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_project:projector|Mult0" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_project.v Line: 103
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_fp32_mvp3:mvp|neon_fp32_v076:unit_fp32|Mult0" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/neon_fp32_v076.v Line: 31
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_shadow_visibility:rt|Mult0" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_visibility.v Line: 51
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_shadow_visibility:rt|Mult1" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_visibility.v Line: 51
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_hclip:clipper|Mult6" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_hclip.v Line: 140
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_hclip:clipper|Mult7" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_hclip.v Line: 141
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_hclip:clipper|Mult2" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_hclip.v Line: 140
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_hclip:clipper|Mult3" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_hclip.v Line: 141
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_hclip:clipper|Mult10" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_hclip.v Line: 140
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_hclip:clipper|Mult11" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_hclip.v Line: 141
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_hclip:clipper|Mult5" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_hclip.v Line: 141
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_hclip:clipper|Mult1" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_hclip.v Line: 141
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_hclip:clipper|Mult9" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_hclip.v Line: 141
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_hclip:clipper|Mult4" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_hclip.v Line: 140
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_hclip:clipper|Mult0" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_hclip.v Line: 140
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|Mult2" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_uv_tile.v Line: 258
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|Mult0" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_uv_tile.v Line: 256
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|Mult1" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_uv_tile.v Line: 257
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult28" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 562
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult26" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 560
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_hclip:clipper|Mult8" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_hclip.v Line: 140
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult27" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 561
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult29" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 563
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult20" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 554
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult18" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 552
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult24" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 558
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult22" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 556
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult19" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 553
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult21" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 555
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult23" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 557
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult25" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 559
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|Mult23" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 166
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|Mult22" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 165
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|Mult21" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 164
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|Mult20" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 163
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|Mult19" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 166
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|Mult18" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 165
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|Mult17" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 164
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|Mult16" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 163
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|Mult15" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 166
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|Mult14" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 165
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|Mult13" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 164
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|Mult12" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 163
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|Mult11" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 166
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|Mult10" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 165
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|Mult9" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 164
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|Mult8" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 163
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|Mult7" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 166
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|Mult6" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 165
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|Mult5" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 164
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|Mult4" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 163
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|Mult3" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 166
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|Mult2" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 165
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|Mult1" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 164
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|Mult0" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 163
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult17" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 474
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult16" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 473
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult15" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 472
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult14" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 471
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult13" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 471
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult12" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 471
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult8" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 469
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult7" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 469
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult6" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 469
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult11" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 470
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult10" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 470
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult9" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 470
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult5" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 74
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult4" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 74
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult1" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 72
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult0" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 72
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult3" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 73
+    Info (278003): Inferred multiplier megafunction ("lpm_mult") from the following logic: "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|Mult2" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 73
+Info (12130): Elaborated megafunction instantiation "altsyncram:pixels_rtl_0"
+Info (12133): Instantiated megafunction "altsyncram:pixels_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "DUAL_PORT"
+    Info (12134): Parameter "WIDTH_A" = "4"
+    Info (12134): Parameter "WIDTHAD_A" = "20"
+    Info (12134): Parameter "NUMWORDS_A" = "614400"
+    Info (12134): Parameter "WIDTH_B" = "4"
+    Info (12134): Parameter "WIDTHAD_B" = "20"
+    Info (12134): Parameter "NUMWORDS_B" = "614400"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_REG_B" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_B" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_B" = "NONE"
+    Info (12134): Parameter "ADDRESS_REG_B" = "CLOCK0"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info (12134): Parameter "READ_DURING_WRITE_MODE_MIXED_PORTS" = "OLD_DATA"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_j8h1.tdf
+    Info (12023): Found entity 1: altsyncram_j8h1 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/altsyncram_j8h1.tdf Line: 32
+Info (12021): Found 1 design units, including 1 entities, in source file db/decode_cua.tdf
+    Info (12023): Found entity 1: decode_cua File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/decode_cua.tdf Line: 23
+Info (12021): Found 1 design units, including 1 entities, in source file db/mux_oob.tdf
+    Info (12023): Found entity 1: mux_oob File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/mux_oob.tdf Line: 23
+Info (12130): Elaborated megafunction instantiation "nova_v1_stage8_render_core:core|nova_v1_stage8_binner:binner|altsyncram:triangles_rtl_0"
+Info (12133): Instantiated megafunction "nova_v1_stage8_render_core:core|nova_v1_stage8_binner:binner|altsyncram:triangles_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "DUAL_PORT"
+    Info (12134): Parameter "WIDTH_A" = "424"
+    Info (12134): Parameter "WIDTHAD_A" = "5"
+    Info (12134): Parameter "NUMWORDS_A" = "24"
+    Info (12134): Parameter "WIDTH_B" = "424"
+    Info (12134): Parameter "WIDTHAD_B" = "5"
+    Info (12134): Parameter "NUMWORDS_B" = "24"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_REG_B" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_B" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_B" = "NONE"
+    Info (12134): Parameter "ADDRESS_REG_B" = "CLOCK0"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info (12134): Parameter "RAM_BLOCK_TYPE" = "M9K"
+    Info (12134): Parameter "RDCONTROL_REG_B" = "CLOCK0"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_k8h1.tdf
+    Info (12023): Found entity 1: altsyncram_k8h1 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/altsyncram_k8h1.tdf Line: 28
+Info (12130): Elaborated megafunction instantiation "nova_scene_link:host_link|altsyncram:records_rtl_0"
+Info (12133): Instantiated megafunction "nova_scene_link:host_link|altsyncram:records_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "DUAL_PORT"
+    Info (12134): Parameter "WIDTH_A" = "512"
+    Info (12134): Parameter "WIDTHAD_A" = "6"
+    Info (12134): Parameter "NUMWORDS_A" = "64"
+    Info (12134): Parameter "WIDTH_B" = "512"
+    Info (12134): Parameter "WIDTHAD_B" = "6"
+    Info (12134): Parameter "NUMWORDS_B" = "64"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_REG_B" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_B" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_B" = "NONE"
+    Info (12134): Parameter "ADDRESS_REG_B" = "CLOCK0"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info (12134): Parameter "RAM_BLOCK_TYPE" = "M9K"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_ube1.tdf
+    Info (12023): Found entity 1: altsyncram_ube1 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/altsyncram_ube1.tdf Line: 28
+Info (12130): Elaborated megafunction instantiation "altsyncram:poses_rtl_0"
+Info (12133): Instantiated megafunction "altsyncram:poses_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "ROM"
+    Info (12134): Parameter "WIDTH_A" = "896"
+    Info (12134): Parameter "WIDTHAD_A" = "8"
+    Info (12134): Parameter "NUMWORDS_A" = "256"
+    Info (12134): Parameter "OUTDATA_REG_A" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info (12134): Parameter "INIT_FILE" = "db/lane.ram0_lane_36cef7.hdl.mif"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_b371.tdf
+    Info (12023): Found entity 1: altsyncram_b371 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/altsyncram_b371.tdf Line: 28
+Info (12130): Elaborated megafunction instantiation "nova_shadow_filter:filter480|altsyncram:fine_rtl_0"
+Info (12133): Instantiated megafunction "nova_shadow_filter:filter480|altsyncram:fine_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "DUAL_PORT"
+    Info (12134): Parameter "WIDTH_A" = "1"
+    Info (12134): Parameter "WIDTHAD_A" = "15"
+    Info (12134): Parameter "NUMWORDS_A" = "32768"
+    Info (12134): Parameter "WIDTH_B" = "1"
+    Info (12134): Parameter "WIDTHAD_B" = "15"
+    Info (12134): Parameter "NUMWORDS_B" = "32768"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_REG_B" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_B" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_B" = "NONE"
+    Info (12134): Parameter "ADDRESS_REG_B" = "CLOCK0"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info (12134): Parameter "READ_DURING_WRITE_MODE_MIXED_PORTS" = "OLD_DATA"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_b6h1.tdf
+    Info (12023): Found entity 1: altsyncram_b6h1 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/altsyncram_b6h1.tdf Line: 32
+Info (12021): Found 1 design units, including 1 entities, in source file db/decode_fsa.tdf
+    Info (12023): Found entity 1: decode_fsa File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/decode_fsa.tdf Line: 23
+Info (12021): Found 1 design units, including 1 entities, in source file db/mux_omb.tdf
+    Info (12023): Found entity 1: mux_omb File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/mux_omb.tdf Line: 23
+Info (12130): Elaborated megafunction instantiation "nova_shadow_filter:filter480|nova_alpha_ram:r10|altsyncram:ram_rtl_0"
+Info (12133): Instantiated megafunction "nova_shadow_filter:filter480|nova_alpha_ram:r10|altsyncram:ram_rtl_0" with the following parameter:
+    Info (12134): Parameter "OPERATION_MODE" = "DUAL_PORT"
+    Info (12134): Parameter "WIDTH_A" = "4"
+    Info (12134): Parameter "WIDTHAD_A" = "10"
+    Info (12134): Parameter "NUMWORDS_A" = "1024"
+    Info (12134): Parameter "WIDTH_B" = "4"
+    Info (12134): Parameter "WIDTHAD_B" = "10"
+    Info (12134): Parameter "NUMWORDS_B" = "1024"
+    Info (12134): Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info (12134): Parameter "OUTDATA_REG_B" = "UNREGISTERED"
+    Info (12134): Parameter "ADDRESS_ACLR_B" = "NONE"
+    Info (12134): Parameter "OUTDATA_ACLR_B" = "NONE"
+    Info (12134): Parameter "ADDRESS_REG_B" = "CLOCK0"
+    Info (12134): Parameter "INDATA_ACLR_A" = "NONE"
+    Info (12134): Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info (12134): Parameter "RAM_BLOCK_TYPE" = "M9K"
+Info (12021): Found 1 design units, including 1 entities, in source file db/altsyncram_6ee1.tdf
+    Info (12023): Found entity 1: altsyncram_6ee1 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/altsyncram_6ee1.tdf Line: 28
+Info (12130): Elaborated megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult5" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_filter.v Line: 47
+Info (12133): Instantiated megafunction "nova_shadow_filter:filter480|lpm_mult:Mult5" with the following parameter: File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_filter.v Line: 47
+    Info (12134): Parameter "LPM_WIDTHA" = "8"
+    Info (12134): Parameter "LPM_WIDTHB" = "2"
+    Info (12134): Parameter "LPM_WIDTHP" = "10"
+    Info (12134): Parameter "LPM_WIDTHR" = "10"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "5"
+Info (12131): Elaborated megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult5|multcore:mult_core", which is child of megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult5" File: c:/altera_lite/24.1std/quartus/libraries/megafunctions/lpm_mult.tdf Line: 324
+Info (12131): Elaborated megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult5|multcore:mult_core|mpar_add:padder", which is child of megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult5" File: c:/altera_lite/24.1std/quartus/libraries/megafunctions/multcore.tdf Line: 283
+Info (12131): Elaborated megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult5|multcore:mult_core|mpar_add:padder|lpm_add_sub:adder[0]", which is child of megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult5" File: c:/altera_lite/24.1std/quartus/libraries/megafunctions/mpar_add.tdf Line: 78
+Info (12021): Found 1 design units, including 1 entities, in source file db/add_sub_gbh.tdf
+    Info (12023): Found entity 1: add_sub_gbh File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/add_sub_gbh.tdf Line: 23
+Info (12131): Elaborated megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult5|altshift:external_latency_ffs", which is child of megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult5" File: c:/altera_lite/24.1std/quartus/libraries/megafunctions/lpm_mult.tdf Line: 352
+Info (12130): Elaborated megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult4" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_filter.v Line: 47
+Info (12133): Instantiated megafunction "nova_shadow_filter:filter480|lpm_mult:Mult4" with the following parameter: File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_filter.v Line: 47
+    Info (12134): Parameter "LPM_WIDTHA" = "8"
+    Info (12134): Parameter "LPM_WIDTHB" = "3"
+    Info (12134): Parameter "LPM_WIDTHP" = "11"
+    Info (12134): Parameter "LPM_WIDTHR" = "11"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "5"
+Info (12131): Elaborated megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult4|multcore:mult_core", which is child of megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult4" File: c:/altera_lite/24.1std/quartus/libraries/megafunctions/lpm_mult.tdf Line: 324
+Info (12131): Elaborated megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult4|multcore:mult_core|mpar_add:padder", which is child of megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult4" File: c:/altera_lite/24.1std/quartus/libraries/megafunctions/multcore.tdf Line: 283
+Info (12131): Elaborated megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult4|multcore:mult_core|mpar_add:padder|lpm_add_sub:adder[0]", which is child of megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult4" File: c:/altera_lite/24.1std/quartus/libraries/megafunctions/mpar_add.tdf Line: 78
+Info (12131): Elaborated megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult4|multcore:mult_core|mpar_add:padder|mpar_add:sub_par_add", which is child of megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult4" File: c:/altera_lite/24.1std/quartus/libraries/megafunctions/mpar_add.tdf Line: 138
+Info (12131): Elaborated megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult4|multcore:mult_core|mpar_add:padder|mpar_add:sub_par_add|lpm_add_sub:adder[0]", which is child of megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult4" File: c:/altera_lite/24.1std/quartus/libraries/megafunctions/mpar_add.tdf Line: 78
+Info (12021): Found 1 design units, including 1 entities, in source file db/add_sub_och.tdf
+    Info (12023): Found entity 1: add_sub_och File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/add_sub_och.tdf Line: 23
+Info (12131): Elaborated megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult4|altshift:external_latency_ffs", which is child of megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult4" File: c:/altera_lite/24.1std/quartus/libraries/megafunctions/lpm_mult.tdf Line: 352
+Info (12130): Elaborated megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult2" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_filter.v Line: 46
+Info (12133): Instantiated megafunction "nova_shadow_filter:filter480|lpm_mult:Mult2" with the following parameter: File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_filter.v Line: 46
+    Info (12134): Parameter "LPM_WIDTHA" = "4"
+    Info (12134): Parameter "LPM_WIDTHB" = "4"
+    Info (12134): Parameter "LPM_WIDTHP" = "8"
+    Info (12134): Parameter "LPM_WIDTHR" = "8"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "5"
+Info (12021): Found 1 design units, including 1 entities, in source file db/mult_c8t.tdf
+    Info (12023): Found entity 1: mult_c8t File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/mult_c8t.tdf Line: 29
+Info (12130): Elaborated megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult3" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_filter.v Line: 46
+Info (12133): Instantiated megafunction "nova_shadow_filter:filter480|lpm_mult:Mult3" with the following parameter: File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_filter.v Line: 46
+    Info (12134): Parameter "LPM_WIDTHA" = "4"
+    Info (12134): Parameter "LPM_WIDTHB" = "3"
+    Info (12134): Parameter "LPM_WIDTHP" = "7"
+    Info (12134): Parameter "LPM_WIDTHR" = "7"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "5"
+Info (12131): Elaborated megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult3|multcore:mult_core", which is child of megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult3" File: c:/altera_lite/24.1std/quartus/libraries/megafunctions/lpm_mult.tdf Line: 324
+Info (12131): Elaborated megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult3|multcore:mult_core|mpar_add:padder", which is child of megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult3" File: c:/altera_lite/24.1std/quartus/libraries/megafunctions/multcore.tdf Line: 283
+Info (12131): Elaborated megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult3|multcore:mult_core|mpar_add:padder|lpm_add_sub:adder[0]", which is child of megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult3" File: c:/altera_lite/24.1std/quartus/libraries/megafunctions/mpar_add.tdf Line: 78
+Info (12021): Found 1 design units, including 1 entities, in source file db/add_sub_cbh.tdf
+    Info (12023): Found entity 1: add_sub_cbh File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/add_sub_cbh.tdf Line: 23
+Info (12131): Elaborated megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult3|multcore:mult_core|mpar_add:padder|mpar_add:sub_par_add", which is child of megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult3" File: c:/altera_lite/24.1std/quartus/libraries/megafunctions/mpar_add.tdf Line: 138
+Info (12131): Elaborated megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult3|multcore:mult_core|mpar_add:padder|mpar_add:sub_par_add|lpm_add_sub:adder[0]", which is child of megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult3" File: c:/altera_lite/24.1std/quartus/libraries/megafunctions/mpar_add.tdf Line: 78
+Info (12021): Found 1 design units, including 1 entities, in source file db/add_sub_dbh.tdf
+    Info (12023): Found entity 1: add_sub_dbh File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/add_sub_dbh.tdf Line: 23
+Info (12131): Elaborated megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult3|altshift:external_latency_ffs", which is child of megafunction instantiation "nova_shadow_filter:filter480|lpm_mult:Mult3" File: c:/altera_lite/24.1std/quartus/libraries/megafunctions/lpm_mult.tdf Line: 352
+Info (12130): Elaborated megafunction instantiation "nova_v1_stage8_render_core:core|nova_v1_stage8_project:projector|lpm_mult:Mult1" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_project.v Line: 123
+Info (12133): Instantiated megafunction "nova_v1_stage8_render_core:core|nova_v1_stage8_project:projector|lpm_mult:Mult1" with the following parameter: File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_project.v Line: 123
+    Info (12134): Parameter "LPM_WIDTHA" = "14"
+    Info (12134): Parameter "LPM_WIDTHB" = "14"
+    Info (12134): Parameter "LPM_WIDTHP" = "28"
+    Info (12134): Parameter "LPM_WIDTHR" = "28"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "SIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "6"
+Info (12021): Found 1 design units, including 1 entities, in source file db/mult_u5t.tdf
+    Info (12023): Found entity 1: mult_u5t File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/mult_u5t.tdf Line: 29
+Info (12130): Elaborated megafunction instantiation "nova_v1_stage8_render_core:core|nova_v1_stage8_project:projector|lpm_mult:Mult0" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_project.v Line: 103
+Info (12133): Instantiated megafunction "nova_v1_stage8_render_core:core|nova_v1_stage8_project:projector|lpm_mult:Mult0" with the following parameter: File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_project.v Line: 103
+    Info (12134): Parameter "LPM_WIDTHA" = "18"
+    Info (12134): Parameter "LPM_WIDTHB" = "16"
+    Info (12134): Parameter "LPM_WIDTHP" = "34"
+    Info (12134): Parameter "LPM_WIDTHR" = "34"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "5"
+Info (12021): Found 1 design units, including 1 entities, in source file db/mult_3dt.tdf
+    Info (12023): Found entity 1: mult_3dt File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/mult_3dt.tdf Line: 29
+Info (12130): Elaborated megafunction instantiation "nova_v1_stage8_render_core:core|nova_v1_fp32_mvp3:mvp|neon_fp32_v076:unit_fp32|lpm_mult:Mult0" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/neon_fp32_v076.v Line: 31
+Info (12133): Instantiated megafunction "nova_v1_stage8_render_core:core|nova_v1_fp32_mvp3:mvp|neon_fp32_v076:unit_fp32|lpm_mult:Mult0" with the following parameter: File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/neon_fp32_v076.v Line: 31
+    Info (12134): Parameter "LPM_WIDTHA" = "24"
+    Info (12134): Parameter "LPM_WIDTHB" = "24"
+    Info (12134): Parameter "LPM_WIDTHP" = "48"
+    Info (12134): Parameter "LPM_WIDTHR" = "48"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "5"
+Info (12021): Found 1 design units, including 1 entities, in source file db/mult_4dt.tdf
+    Info (12023): Found entity 1: mult_4dt File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/mult_4dt.tdf Line: 31
+Info (12130): Elaborated megafunction instantiation "nova_shadow_visibility:rt|lpm_mult:Mult0" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_visibility.v Line: 51
+Info (12133): Instantiated megafunction "nova_shadow_visibility:rt|lpm_mult:Mult0" with the following parameter: File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_shadow_visibility.v Line: 51
+    Info (12134): Parameter "LPM_WIDTHA" = "17"
+    Info (12134): Parameter "LPM_WIDTHB" = "17"
+    Info (12134): Parameter "LPM_WIDTHP" = "34"
+    Info (12134): Parameter "LPM_WIDTHR" = "34"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "SIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "5"
+Info (12021): Found 1 design units, including 1 entities, in source file db/mult_06t.tdf
+    Info (12023): Found entity 1: mult_06t File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/mult_06t.tdf Line: 29
+Info (12130): Elaborated megafunction instantiation "nova_v1_stage8_render_core:core|nova_v1_stage8_hclip:clipper|lpm_mult:Mult6" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_hclip.v Line: 140
+Info (12133): Instantiated megafunction "nova_v1_stage8_render_core:core|nova_v1_stage8_hclip:clipper|lpm_mult:Mult6" with the following parameter: File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_hclip.v Line: 140
+    Info (12134): Parameter "LPM_WIDTHA" = "16"
+    Info (12134): Parameter "LPM_WIDTHB" = "17"
+    Info (12134): Parameter "LPM_WIDTHP" = "33"
+    Info (12134): Parameter "LPM_WIDTHR" = "33"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "5"
+Info (12021): Found 1 design units, including 1 entities, in source file db/mult_1dt.tdf
+    Info (12023): Found entity 1: mult_1dt File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/mult_1dt.tdf Line: 29
+Info (12130): Elaborated megafunction instantiation "nova_v1_stage8_render_core:core|nova_v1_stage8_hclip:clipper|lpm_mult:Mult7" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_hclip.v Line: 141
+Info (12133): Instantiated megafunction "nova_v1_stage8_render_core:core|nova_v1_stage8_hclip:clipper|lpm_mult:Mult7" with the following parameter: File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_hclip.v Line: 141
+    Info (12134): Parameter "LPM_WIDTHA" = "17"
+    Info (12134): Parameter "LPM_WIDTHB" = "18"
+    Info (12134): Parameter "LPM_WIDTHP" = "35"
+    Info (12134): Parameter "LPM_WIDTHR" = "35"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "SIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "6"
+Info (12021): Found 1 design units, including 1 entities, in source file db/mult_36t.tdf
+    Info (12023): Found entity 1: mult_36t File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/mult_36t.tdf Line: 29
+Info (12130): Elaborated megafunction instantiation "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|lpm_mult:Mult2" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_uv_tile.v Line: 258
+Info (12133): Instantiated megafunction "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|lpm_mult:Mult2" with the following parameter: File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_uv_tile.v Line: 258
+    Info (12134): Parameter "LPM_WIDTHA" = "5"
+    Info (12134): Parameter "LPM_WIDTHB" = "5"
+    Info (12134): Parameter "LPM_WIDTHP" = "10"
+    Info (12134): Parameter "LPM_WIDTHR" = "10"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "5"
+Info (12021): Found 1 design units, including 1 entities, in source file db/mult_n9t.tdf
+    Info (12023): Found entity 1: mult_n9t File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/mult_n9t.tdf Line: 29
+Info (12130): Elaborated megafunction instantiation "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|lpm_mult:Mult1" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_uv_tile.v Line: 257
+Info (12133): Instantiated megafunction "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|lpm_mult:Mult1" with the following parameter: File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_uv_tile.v Line: 257
+    Info (12134): Parameter "LPM_WIDTHA" = "6"
+    Info (12134): Parameter "LPM_WIDTHB" = "6"
+    Info (12134): Parameter "LPM_WIDTHP" = "12"
+    Info (12134): Parameter "LPM_WIDTHR" = "12"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "5"
+Info (12021): Found 1 design units, including 1 entities, in source file db/mult_r9t.tdf
+    Info (12023): Found entity 1: mult_r9t File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/mult_r9t.tdf Line: 29
+Info (12130): Elaborated megafunction instantiation "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|lpm_mult:Mult28" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 562
+Info (12133): Instantiated megafunction "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|lpm_mult:Mult28" with the following parameter: File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 562
+    Info (12134): Parameter "LPM_WIDTHA" = "16"
+    Info (12134): Parameter "LPM_WIDTHB" = "16"
+    Info (12134): Parameter "LPM_WIDTHP" = "32"
+    Info (12134): Parameter "LPM_WIDTHR" = "32"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "6"
+Info (12021): Found 1 design units, including 1 entities, in source file db/mult_0dt.tdf
+    Info (12023): Found entity 1: mult_0dt File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/mult_0dt.tdf Line: 29
+Info (12130): Elaborated megafunction instantiation "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|lpm_mult:Mult23" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 166
+Info (12133): Instantiated megafunction "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|lpm_mult:Mult23" with the following parameter: File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 166
+    Info (12134): Parameter "LPM_WIDTHA" = "16"
+    Info (12134): Parameter "LPM_WIDTHB" = "17"
+    Info (12134): Parameter "LPM_WIDTHP" = "33"
+    Info (12134): Parameter "LPM_WIDTHR" = "33"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "5"
+Info (12130): Elaborated megafunction instantiation "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|lpm_mult:Mult21" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 164
+Info (12133): Instantiated megafunction "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|lpm_mult:Mult21" with the following parameter: File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 164
+    Info (12134): Parameter "LPM_WIDTHA" = "16"
+    Info (12134): Parameter "LPM_WIDTHB" = "17"
+    Info (12134): Parameter "LPM_WIDTHP" = "33"
+    Info (12134): Parameter "LPM_WIDTHR" = "33"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "5"
+Info (12130): Elaborated megafunction instantiation "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|lpm_mult:Mult20" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 163
+Info (12133): Instantiated megafunction "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|lpm_mult:Mult20" with the following parameter: File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 163
+    Info (12134): Parameter "LPM_WIDTHA" = "16"
+    Info (12134): Parameter "LPM_WIDTHB" = "16"
+    Info (12134): Parameter "LPM_WIDTHP" = "32"
+    Info (12134): Parameter "LPM_WIDTHR" = "32"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "6"
+Info (12130): Elaborated megafunction instantiation "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|lpm_mult:Mult19" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 166
+Info (12133): Instantiated megafunction "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|nova_v1_stage10_recip_pipe:reciprocal|lpm_mult:Mult19" with the following parameter: File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_recip_pipe.v Line: 166
+    Info (12134): Parameter "LPM_WIDTHA" = "16"
+    Info (12134): Parameter "LPM_WIDTHB" = "16"
+    Info (12134): Parameter "LPM_WIDTHP" = "32"
+    Info (12134): Parameter "LPM_WIDTHR" = "32"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "6"
+Info (12130): Elaborated megafunction instantiation "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|lpm_mult:Mult17" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 474
+Info (12133): Instantiated megafunction "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|lpm_mult:Mult17" with the following parameter: File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 474
+    Info (12134): Parameter "LPM_WIDTHA" = "22"
+    Info (12134): Parameter "LPM_WIDTHB" = "17"
+    Info (12134): Parameter "LPM_WIDTHP" = "39"
+    Info (12134): Parameter "LPM_WIDTHR" = "39"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "SIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "6"
+Info (12021): Found 1 design units, including 1 entities, in source file db/mult_26t.tdf
+    Info (12023): Found entity 1: mult_26t File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/mult_26t.tdf Line: 31
+Info (12130): Elaborated megafunction instantiation "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|lpm_mult:Mult14" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 471
+Info (12133): Instantiated megafunction "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|lpm_mult:Mult14" with the following parameter: File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 471
+    Info (12134): Parameter "LPM_WIDTHA" = "22"
+    Info (12134): Parameter "LPM_WIDTHB" = "32"
+    Info (12134): Parameter "LPM_WIDTHP" = "54"
+    Info (12134): Parameter "LPM_WIDTHR" = "54"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "SIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "5"
+Info (12021): Found 1 design units, including 1 entities, in source file db/mult_r5t.tdf
+    Info (12023): Found entity 1: mult_r5t File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/mult_r5t.tdf Line: 31
+Info (12130): Elaborated megafunction instantiation "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|lpm_mult:Mult5" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 74
+Info (12133): Instantiated megafunction "nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|lpm_mult:Mult5" with the following parameter: File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage10_uv_pipe.v Line: 74
+    Info (12134): Parameter "LPM_WIDTHA" = "13"
+    Info (12134): Parameter "LPM_WIDTHB" = "14"
+    Info (12134): Parameter "LPM_WIDTHP" = "27"
+    Info (12134): Parameter "LPM_WIDTHR" = "27"
+    Info (12134): Parameter "LPM_WIDTHS" = "1"
+    Info (12134): Parameter "LPM_REPRESENTATION" = "SIGNED"
+    Info (12134): Parameter "INPUT_A_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "INPUT_B_IS_CONSTANT" = "NO"
+    Info (12134): Parameter "MAXIMIZE_SPEED" = "6"
+Info (12021): Found 1 design units, including 1 entities, in source file db/mult_s5t.tdf
+    Info (12023): Found entity 1: mult_s5t File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/mult_s5t.tdf Line: 29
+Warning (14284): Synthesized away the following node(s):
+    Warning (14285): Synthesized away the following LCELL buffer node(s):
+        Warning (14320): Synthesized away node "nova_shadow_filter:filter480|lpm_mult:Mult0|mult_c8t:auto_generated|le5a[4]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/mult_c8t.tdf Line: 43
+        Warning (14320): Synthesized away node "nova_shadow_filter:filter480|lpm_mult:Mult2|mult_c8t:auto_generated|le5a[4]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/db/mult_c8t.tdf Line: 43
+Warning (12241): 9 hierarchies have connectivity warnings - see the Connectivity Checks report folder
+Info (13014): Ignored 2411 buffer(s)
+    Info (13016): Ignored 8 CARRY_SUM buffer(s)
+    Info (13019): Ignored 2403 SOFT buffer(s)
+Info (13000): Registers with preset signals will power-up high File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/budget_controller.v Line: 20
+Info (13003): DEV_CLRn pin will set, and not reset, register with preset signal due to NOT Gate Push-Back
+Info (286030): Timing-Driven Synthesis is running
+Info (17049): 575 registers lost all their fanouts during netlist optimizations.
+Info (144001): Generated suppressed messages file C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/output_files/lane.map.smsg
+Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
+    Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
+Warning (21074): Design contains 26 input pin(s) that do not drive logic
+    Warning (15610): No output dependent on input pin "enable_in[0]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 2
+    Warning (15610): No output dependent on input pin "enable_in[1]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 2
+    Warning (15610): No output dependent on input pin "enable_in[2]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 2
+    Warning (15610): No output dependent on input pin "r_in[0]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Warning (15610): No output dependent on input pin "r_in[1]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Warning (15610): No output dependent on input pin "r_in[2]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Warning (15610): No output dependent on input pin "r_in[3]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Warning (15610): No output dependent on input pin "r_in[4]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Warning (15610): No output dependent on input pin "r_in[5]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Warning (15610): No output dependent on input pin "r_in[6]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Warning (15610): No output dependent on input pin "g_in[0]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Warning (15610): No output dependent on input pin "g_in[1]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Warning (15610): No output dependent on input pin "g_in[2]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Warning (15610): No output dependent on input pin "g_in[3]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Warning (15610): No output dependent on input pin "g_in[4]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Warning (15610): No output dependent on input pin "g_in[5]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Warning (15610): No output dependent on input pin "g_in[6]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Warning (15610): No output dependent on input pin "g_in[7]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Warning (15610): No output dependent on input pin "b_in[0]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Warning (15610): No output dependent on input pin "b_in[1]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Warning (15610): No output dependent on input pin "b_in[2]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Warning (15610): No output dependent on input pin "b_in[3]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Warning (15610): No output dependent on input pin "b_in[4]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Warning (15610): No output dependent on input pin "b_in[5]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Warning (15610): No output dependent on input pin "b_in[6]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Warning (15610): No output dependent on input pin "b_in[7]" File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+Info (21057): Implemented 102502 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 32 input pins
+    Info (21059): Implemented 31 output pins
+    Info (21061): Implemented 100075 logic cells
+    Info (21064): Implemented 2152 RAM segments
+    Info (21062): Implemented 212 DSP elements
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 70 warnings
+    Info: Peak virtual memory: 5920 megabytes
+    Info: Processing ended: Fri Dec 11 22:37:27 2026
+    Info: Elapsed time: 00:05:09
+    Info: Total CPU time (on all processors): 00:05:19
+Info: *******************************************************************
+Info: Running Quartus Prime Fitter
+    Info: Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
+    Info: Processing started: Fri Dec 11 22:37:28 2026
+Info: Command: quartus_fit --read_settings_files=off --write_settings_files=off lane -c lane
+Info: qfit2_default_script.tcl version: #1
+Info: Project  = lane
+Info: Revision = lane
+Info (20032): Parallel compilation is enabled and will use up to 2 processors
+Info (119006): Selected device 10CL120ZF484I8G for design "lane"
+Info (21077): Low junction temperature is -40 degrees C
+Info (21077): High junction temperature is 100 degrees C
+Info (171003): Fitter is performing an Auto Fit compilation, which may decrease Fitter effort to reduce compilation time
+Warning (292013): Feature LogicLock is only available with a valid subscription license. You can purchase a software subscription to gain full access to this feature.
+Info (176444): Device migration not selected. If you intend to use device migration later, you may need to change the pin assignments as they may be incompatible with other devices
+    Info (176445): Device 10CL016ZF484I8G is compatible
+    Info (176445): Device 10CL040ZF484I8G is compatible
+    Info (176445): Device 10CL055ZF484I8G is compatible
+    Info (176445): Device 10CL080ZF484I8G is compatible
+Info (169124): Fitter converted 5 user pins into dedicated programming pins
+    Info (169125): Pin ~ALTERA_ASDO_DATA1~ is reserved at location D1
+    Info (169125): Pin ~ALTERA_FLASH_nCE_nCSO~ is reserved at location E2
+    Info (169125): Pin ~ALTERA_DCLK~ is reserved at location K2
+    Info (169125): Pin ~ALTERA_DATA0~ is reserved at location K1
+    Info (169125): Pin ~ALTERA_nCEO~ is reserved at location K22
+Warning (15714): Some pins have incomplete I/O assignments. Refer to the I/O Assignment Warnings report for details
+Info (176045): Design uses memory blocks. Violating setup or hold times of memory block address registers for either read or write operations could cause memory contents to be corrupted. Make sure that all memory block address registers meet the setup and hold time requirements.
+Info (332104): Reading SDC File: 'lane.sdc'
+Info (332151): Clock uncertainty is not calculated until you update the timing netlist.
+Info (332154): The derive_clock_uncertainty command did not apply clock uncertainty to any clock-to-clock transfers.
+Info (332129): Detected timing requirements -- optimizing circuit to achieve only the specified requirements
+Info (332111): Found 2 clocks
+    Info (332111):   Period   Clock Name
+    Info (332111): ======== ============
+    Info (332111):   13.468    input_clk
+    Info (332111):   13.468   output_clk
+Info (176353): Automatically promoted node clk~input (placed in PIN T22 (CLK7, DIFFCLK_3n)) File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 2
+    Info (176355): Automatically promoted destinations to use location or clock signal Global Clock CLKCTRL_G8
+    Info (176356): Following destination nodes may be non-global or may not use global or regional clocks
+        Info (176357): Destination node clk_o~output File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 4
+Info (176353): Automatically promoted node reset_pipe[1]  File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 9
+    Info (176355): Automatically promoted destinations to use location or clock signal Global Clock
+    Info (176356): Following destination nodes may be non-global or may not use global or regional clocks
+        Info (176357): Destination node r_out[2]~reg0 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 343
+        Info (176357): Destination node r_out[3]~reg0 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 343
+        Info (176357): Destination node r_out[4]~reg0 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 343
+        Info (176357): Destination node r_out[7]~reg0 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 343
+        Info (176357): Destination node g_out[3]~reg0 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 343
+        Info (176357): Destination node g_out[4]~reg0 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 343
+        Info (176357): Destination node have_image File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 370
+        Info (176357): Destination node measured_valid File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 258
+        Info (176357): Destination node mvu_interpolate:shadow_midpoint|done File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/mvu_interpolate.v Line: 10
+        Info (176357): Destination node nova_v1_stage8_render_core:core|nova_v1_stage8_project:projector|out_error File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/rtl/nova_v1_stage8_project.v Line: 16
+        Info (176358): Non-global destination nodes limited to 10 nodes
+Info (176233): Starting register packing
+Info (176235): Finished register packing
+    Extra Info (176218): Packed 1856 registers into blocks of type Embedded multiplier block
+    Extra Info (176218): Packed 16 registers into blocks of type Embedded multiplier output
+    Extra Info (176220): Created 996 register duplicates
+Info (171121): Fitter preparation operations ending: elapsed time is 00:01:23
+Info (14896): Fitter has disabled Advanced Physical Optimization because it is not supported for the current family.
+Info (170189): Fitter placement preparation operations beginning
+Info (170190): Fitter placement preparation operations ending: elapsed time is 00:01:01
+Info (170191): Fitter placement operations beginning
+Info (170137): Fitter placement was successful
+Info (170192): Fitter placement operations ending: elapsed time is 00:12:21
+Info (170193): Fitter routing operations beginning
+Info (170195): Router estimated average interconnect usage is 33% of the available device resources
+    Info (170196): Router estimated peak interconnect usage is 57% of the available device resources in the region that extends from location X34_Y49 to location X45_Y60
+Info (170199): The Fitter performed an Auto Fit compilation.  Optimizations were skipped to reduce compilation time.
+    Info (170201): Optimizations that may affect the design's routability were skipped
+Info (170194): Fitter routing operations ending: elapsed time is 00:03:55
+Info (11888): Total time spent on timing analysis during the Fitter is 100.19 seconds.
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Info (11218): Fitter post-fit operations ending: elapsed time is 00:01:49
+Warning (169177): 32 pins must meet Intel FPGA requirements for 3.3-, 3.0-, and 2.5-V interfaces. For more information, refer to AN 447: Interfacing Cyclone 10 LP Devices with 3.3/3.0/2.5-V LVTTL/LVCMOS I/O Systems.
+    Info (169178): Pin enable_in[0] uses I/O standard 3.3-V LVTTL at AB14 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 2
+    Info (169178): Pin enable_in[1] uses I/O standard 3.3-V LVTTL at AA14 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 2
+    Info (169178): Pin enable_in[2] uses I/O standard 3.3-V LVTTL at AB13 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 2
+    Info (169178): Pin r_in[0] uses I/O standard 3.3-V LVTTL at V21 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin r_in[1] uses I/O standard 3.3-V LVTTL at W22 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin r_in[2] uses I/O standard 3.3-V LVTTL at W21 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin r_in[3] uses I/O standard 3.3-V LVTTL at Y22 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin r_in[4] uses I/O standard 3.3-V LVTTL at AA22 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin r_in[5] uses I/O standard 3.3-V LVTTL at AA21 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin r_in[6] uses I/O standard 3.3-V LVTTL at AB20 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin g_in[0] uses I/O standard 3.3-V LVTTL at N21 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin g_in[1] uses I/O standard 3.3-V LVTTL at P22 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin g_in[2] uses I/O standard 3.3-V LVTTL at P21 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin g_in[3] uses I/O standard 3.3-V LVTTL at R22 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin g_in[4] uses I/O standard 3.3-V LVTTL at R21 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin g_in[5] uses I/O standard 3.3-V LVTTL at U22 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin g_in[6] uses I/O standard 3.3-V LVTTL at U21 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin g_in[7] uses I/O standard 3.3-V LVTTL at V22 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin b_in[0] uses I/O standard 3.3-V LVTTL at J22 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin b_in[1] uses I/O standard 3.3-V LVTTL at J21 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin b_in[2] uses I/O standard 3.3-V LVTTL at J20 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin b_in[3] uses I/O standard 3.3-V LVTTL at L22 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin b_in[4] uses I/O standard 3.3-V LVTTL at L21 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin b_in[5] uses I/O standard 3.3-V LVTTL at M22 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin b_in[6] uses I/O standard 3.3-V LVTTL at M21 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin b_in[7] uses I/O standard 3.3-V LVTTL at N22 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin clk uses I/O standard 3.3-V LVTTL at T22 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 2
+    Info (169178): Pin vs_in uses I/O standard 3.3-V LVTTL at AA19 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin reset_n uses I/O standard 3.3-V LVTTL at AB16 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 2
+    Info (169178): Pin hs_in uses I/O standard 3.3-V LVTTL at AB18 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin de_in uses I/O standard 3.3-V LVTTL at AB19 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+    Info (169178): Pin r_in[7] uses I/O standard 3.3-V LVTTL at AA20 File: C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/lane.v Line: 3
+Info (144001): Generated suppressed messages file C:/Users/Jostin/OneDrive/Documents/ChatGPT/NovaGpu/Etapa19/lab/output_files/lane.fit.smsg
+Info: Quartus Prime Fitter was successful. 0 errors, 3 warnings
+    Info: Peak virtual memory: 6948 megabytes
+    Info: Processing ended: Fri Dec 11 22:59:17 2026
+    Info: Elapsed time: 00:21:49
+    Info: Total CPU time (on all processors): 00:34:51
+Info: *******************************************************************
+Info: Running Quartus Prime Assembler
+    Info: Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
+    Info: Processing started: Fri Dec 11 22:59:19 2026
+Info: Command: quartus_asm --read_settings_files=off --write_settings_files=off lane -c lane
+Info (115031): Writing out detailed assembly data for power analysis
+Info (115030): Assembler is generating device programming files
+Info: Quartus Prime Assembler was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 5298 megabytes
+    Info: Processing ended: Fri Dec 11 22:59:26 2026
+    Info: Elapsed time: 00:00:07
+    Info: Total CPU time (on all processors): 00:00:07
+Info (293026): Skipped module Power Analyzer due to the assignment FLOW_ENABLE_POWER_ANALYZER
+Info: *******************************************************************
+Info: Running Quartus Prime Timing Analyzer
+    Info: Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
+    Info: Processing started: Fri Dec 11 22:59:27 2026
+Info: Command: quartus_sta lane -c lane
+Info: qsta_default_script.tcl version: #1
+Info (20032): Parallel compilation is enabled and will use up to 2 processors
+Info (21077): Low junction temperature is -40 degrees C
+Info (21077): High junction temperature is 100 degrees C
+Info (332104): Reading SDC File: 'lane.sdc'
+Info (332151): Clock uncertainty is not calculated until you update the timing netlist.
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info: Found TIMING_ANALYZER_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info: Analyzing Slow 1000mV 100C Model
+Info (332146): Worst-case setup slack is 0.562
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.562               0.000 input_clk 
+    Info (332119):     7.974               0.000 output_clk 
+Info (332146): Worst-case hold slack is 0.220
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.220               0.000 input_clk 
+    Info (332119):     0.792               0.000 output_clk 
+Info (332146): Worst-case recovery slack is 6.628
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     6.628               0.000 input_clk 
+Info (332146): Worst-case removal slack is 3.601
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     3.601               0.000 input_clk 
+Info (332146): Worst-case minimum pulse width slack is 6.119
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     6.119               0.000 input_clk 
+    Info (332119):     6.617               0.000 output_clk 
+Info: Analyzing Slow 1000mV -40C Model
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info (332146): Worst-case setup slack is 1.596
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     1.596               0.000 input_clk 
+    Info (332119):     7.934               0.000 output_clk 
+Info (332146): Worst-case hold slack is 0.363
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.363               0.000 input_clk 
+    Info (332119):     0.703               0.000 output_clk 
+Info (332146): Worst-case recovery slack is 7.048
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     7.048               0.000 input_clk 
+Info (332146): Worst-case removal slack is 3.363
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     3.363               0.000 input_clk 
+Info (332146): Worst-case minimum pulse width slack is 6.076
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     6.076               0.000 input_clk 
+    Info (332119):     6.658               0.000 output_clk 
+Info: Analyzing Fast 1000mV -40C Model
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info (332146): Worst-case setup slack is 6.365
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     6.365               0.000 input_clk 
+    Info (332119):    10.271               0.000 output_clk 
+Info (332146): Worst-case hold slack is 0.190
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     0.190               0.000 input_clk 
+    Info (332119):     0.358               0.000 output_clk 
+Info (332146): Worst-case recovery slack is 9.515
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     9.515               0.000 input_clk 
+Info (332146): Worst-case removal slack is 1.964
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     1.964               0.000 input_clk 
+Info (332146): Worst-case minimum pulse width slack is 6.049
+    Info (332119):     Slack       End Point TNS Clock 
+    Info (332119): ========= =================== =====================
+    Info (332119):     6.049               0.000 input_clk 
+    Info (332119):     6.565               0.000 output_clk 
+Info (332101): Design is fully constrained for setup requirements
+Info (332101): Design is fully constrained for hold requirements
+Info: Quartus Prime Timing Analyzer was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 5938 megabytes
+    Info: Processing ended: Fri Dec 11 23:00:37 2026
+    Info: Elapsed time: 00:01:10
+    Info: Total CPU time (on all processors): 00:01:53
+Info (293000): Quartus Prime Full Compilation was successful. 0 errors, 73 warnings
+Info (23030): Evaluation of Tcl script c:/altera_lite/24.1std/quartus/common/tcl/internal/qsh_flow.tcl was successful
+Info: Quartus Prime Shell was successful. 0 errors, 73 warnings
+    Info: Peak virtual memory: 4736 megabytes
+    Info: Processing ended: Fri Dec 11 23:00:38 2026
+    Info: Elapsed time: 00:28:22
+    Info: Total CPU time (on all processors): 00:00:03

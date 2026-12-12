@@ -1,0 +1,2 @@
+PASS GIA prediction, trust, discontinuity and stalled output
+../tests/tb_gia.v:17: $finish called at 380000 (1ps)

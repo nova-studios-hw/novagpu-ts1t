@@ -1,0 +1,220 @@
+
+State Machine - |lane|state
+Name state.TEX_WRITE state.TEX_SELECT state.TEX_FETCH state.SMOOTH state.FACE_FETCH state.SHADOW_FETCH state.HOST_MATRIX state.PREP_SHADOW_BOUNDS state.PREP_SHADOW_TRI state.MID_OUTPUT state.MID_INPUT state.MID_START state.SHADE state.SKIP_RAY state.FILTER state.COORD_WAIT state.TOKEN_WAIT state.TOKEN_MATERIAL state.TOKEN_FACE state.POSE state.FAULT state.PRESENT state.WAIT_FRAME state.END_FRAME state.TRIANGLE state.BEGIN_FRAME state.RAY_WAIT state.RAY_SEND state.RAY_COORD state.LOAD state.CLEAR state.TEXTURE 
+state.TEXTURE 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+state.CLEAR 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 
+state.LOAD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 
+state.RAY_COORD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 
+state.RAY_SEND 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 
+state.RAY_WAIT 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 
+state.BEGIN_FRAME 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 
+state.TRIANGLE 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 
+state.END_FRAME 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 
+state.WAIT_FRAME 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 
+state.PRESENT 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 
+state.FAULT 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 
+state.POSE 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 
+state.TOKEN_FACE 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.TOKEN_MATERIAL 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.TOKEN_WAIT 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.COORD_WAIT 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.FILTER 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.SKIP_RAY 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.SHADE 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.MID_START 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.MID_INPUT 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.MID_OUTPUT 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.PREP_SHADOW_TRI 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.PREP_SHADOW_BOUNDS 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.HOST_MATRIX 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.SHADOW_FETCH 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.FACE_FETCH 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.SMOOTH 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.TEX_FETCH 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.TEX_SELECT 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.TEX_WRITE 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |lane|nova_v1_stage8_render_core:core|geom_state
+Name geom_state.G_IDLE geom_state.G_CLIP geom_state.G_MVP 
+geom_state.G_IDLE 0 0 0 
+geom_state.G_MVP 1 0 1 
+geom_state.G_CLIP 1 1 0 
+
+State Machine - |lane|nova_v1_stage8_render_core:core|state
+Name state.REPLY state.RENDER state.COLLECT state.IDLE 
+state.IDLE 0 0 0 0 
+state.COLLECT 0 0 1 1 
+state.RENDER 0 1 0 1 
+state.REPLY 1 0 0 1 
+
+State Machine - |lane|nova_v1_stage8_render_core:core|nova_v1_mem_fabric3:fabric|last_owner
+Name last_owner.00 last_owner.10 last_owner.01 
+last_owner.10 0 0 0 
+last_owner.01 0 1 1 
+last_owner.00 1 1 0 
+
+State Machine - |lane|nova_v1_stage8_render_core:core|nova_v1_mem_fabric3:fabric|owner
+Name owner.00 owner.10 owner.01 
+owner.00 0 0 0 
+owner.01 1 0 1 
+owner.10 1 1 0 
+
+State Machine - |lane|nova_v1_stage8_render_core:core|nova_v1_mpe_prefetch:mpe_scanner|state
+Name state.SPEC_WAIT state.SPEC_SEND state.RESP state.DEM_WAIT state.DEM_SEND state.IDLE 
+state.IDLE 0 0 0 0 0 0 
+state.DEM_SEND 0 0 0 0 1 1 
+state.DEM_WAIT 0 0 0 1 0 1 
+state.RESP 0 0 1 0 0 1 
+state.SPEC_SEND 0 1 0 0 0 1 
+state.SPEC_WAIT 1 0 0 0 0 1 
+
+State Machine - |lane|nova_v1_stage8_render_core:core|nova_v1_scanout_stream:scanner|state
+Name state.S_OUT state.S_WAIT state.S_SEND state.S_IDLE 
+state.S_IDLE 0 0 0 0 
+state.S_SEND 0 0 1 1 
+state.S_WAIT 0 1 0 1 
+state.S_OUT 1 0 0 1 
+
+State Machine - |lane|nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|state
+Name state.EXPORT_GROUP state.EXPORT_BANK1 state.EXPORT_BANK0 state.EXPORT_PREP state.BBOX_APPLY state.BBOX_MINMAX state.EXPORT state.DRAIN state.DRAW state.SETUP state.READY state.CLEAR state.IDLE 
+state.IDLE 0 0 0 0 0 0 0 0 0 0 0 0 0 
+state.CLEAR 0 0 0 0 0 0 0 0 0 0 0 1 1 
+state.READY 0 0 0 0 0 0 0 0 0 0 1 0 1 
+state.SETUP 0 0 0 0 0 0 0 0 0 1 0 0 1 
+state.DRAW 0 0 0 0 0 0 0 0 1 0 0 0 1 
+state.DRAIN 0 0 0 0 0 0 0 1 0 0 0 0 1 
+state.EXPORT 0 0 0 0 0 0 1 0 0 0 0 0 1 
+state.BBOX_MINMAX 0 0 0 0 0 1 0 0 0 0 0 0 1 
+state.BBOX_APPLY 0 0 0 0 1 0 0 0 0 0 0 0 1 
+state.EXPORT_PREP 0 0 0 1 0 0 0 0 0 0 0 0 1 
+state.EXPORT_BANK0 0 0 1 0 0 0 0 0 0 0 0 0 1 
+state.EXPORT_BANK1 0 1 0 0 0 0 0 0 0 0 0 0 1 
+state.EXPORT_GROUP 1 0 0 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |lane|nova_v1_stage8_render_core:core|nova_v1_stage8_uv_tile:tile_renderer|nova_v1_stage10_uv_pipe:interp|phase
+Name phase.EMPTY phase.ACTIVE phase.SETUP 
+phase.EMPTY 0 0 0 
+phase.SETUP 1 0 1 
+phase.ACTIVE 1 1 0 
+
+State Machine - |lane|nova_v1_stage8_render_core:core|nova_v1_stage8_binner:binner|state
+Name state.PREP_TILE state.TEST_OVERLAP state.STORE state.DECIDE state.PRODUCTS state.DONE state.ENDT state.TRI state.SCAN state.FETCH state.BEGIN state.COLLECT state.IDLE 
+state.IDLE 0 0 0 0 0 0 0 0 0 0 0 0 0 
+state.COLLECT 0 0 0 0 0 0 0 0 0 0 0 1 1 
+state.BEGIN 0 0 0 0 0 0 0 0 0 0 1 0 1 
+state.FETCH 0 0 0 0 0 0 0 0 0 1 0 0 1 
+state.SCAN 0 0 0 0 0 0 0 0 1 0 0 0 1 
+state.TRI 0 0 0 0 0 0 0 1 0 0 0 0 1 
+state.ENDT 0 0 0 0 0 0 1 0 0 0 0 0 1 
+state.DONE 0 0 0 0 0 1 0 0 0 0 0 0 1 
+state.PRODUCTS 0 0 0 0 1 0 0 0 0 0 0 0 1 
+state.DECIDE 0 0 0 1 0 0 0 0 0 0 0 0 1 
+state.STORE 0 0 1 0 0 0 0 0 0 0 0 0 1 
+state.TEST_OVERLAP 0 1 0 0 0 0 0 0 0 0 0 0 1 
+state.PREP_TILE 1 0 0 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |lane|nova_v1_stage8_render_core:core|nova_v1_stage8_project:projector|state
+Name state.FINISH_TEST state.RESP state.FINISH state.WRITEBACK state.SCALE state.OFFSET state.BOUND state.WAIT state.SEND state.IDLE 
+state.IDLE 0 0 0 0 0 0 0 0 0 0 
+state.SEND 0 0 0 0 0 0 0 0 1 1 
+state.WAIT 0 0 0 0 0 0 0 1 0 1 
+state.BOUND 0 0 0 0 0 0 1 0 0 1 
+state.OFFSET 0 0 0 0 0 1 0 0 0 1 
+state.SCALE 0 0 0 0 1 0 0 0 0 1 
+state.WRITEBACK 0 0 0 1 0 0 0 0 0 1 
+state.FINISH 0 0 1 0 0 0 0 0 0 1 
+state.RESP 0 1 0 0 0 0 0 0 0 1 
+state.FINISH_TEST 1 0 0 0 0 0 0 0 0 1 
+
+State Machine - |lane|nova_v1_stage8_render_core:core|nova_v1_stage8_project:projector|nova_v1_stage9_divider:divider|state
+Name state.PREP state.RESP state.RUN state.IDLE state.SIGN_RESULT 
+state.IDLE 0 0 0 0 0 
+state.RUN 0 0 1 1 0 
+state.RESP 0 1 0 1 0 
+state.PREP 1 0 0 1 0 
+state.SIGN_RESULT 0 0 0 1 1 
+
+State Machine - |lane|nova_v1_stage8_render_core:core|nova_v1_stage8_hclip:clipper|state
+Name state.DONE state.FAN state.COMMIT state.BASE state.SUM state.MUL state.DELTA state.DIV_WAIT state.DIV_SEND state.DECIDE state.DIST state.FETCH state.IDLE 
+state.IDLE 0 0 0 0 0 0 0 0 0 0 0 0 0 
+state.FETCH 0 0 0 0 0 0 0 0 0 0 0 1 1 
+state.DIST 0 0 0 0 0 0 0 0 0 0 1 0 1 
+state.DECIDE 0 0 0 0 0 0 0 0 0 1 0 0 1 
+state.DIV_SEND 0 0 0 0 0 0 0 0 1 0 0 0 1 
+state.DIV_WAIT 0 0 0 0 0 0 0 1 0 0 0 0 1 
+state.DELTA 0 0 0 0 0 0 1 0 0 0 0 0 1 
+state.MUL 0 0 0 0 0 1 0 0 0 0 0 0 1 
+state.SUM 0 0 0 0 1 0 0 0 0 0 0 0 1 
+state.BASE 0 0 0 1 0 0 0 0 0 0 0 0 1 
+state.COMMIT 0 0 1 0 0 0 0 0 0 0 0 0 1 
+state.FAN 0 1 0 0 0 0 0 0 0 0 0 0 1 
+state.DONE 1 0 0 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |lane|nova_v1_stage8_render_core:core|nova_v1_stage8_hclip:clipper|nova_v1_stage9_divider:ratio|state
+Name state.PREP state.RESP state.RUN state.IDLE state.SIGN_RESULT 
+state.IDLE 0 0 0 0 0 
+state.RUN 0 0 1 1 0 
+state.RESP 0 1 0 1 0 
+state.PREP 1 0 0 1 0 
+state.SIGN_RESULT 0 0 0 1 1 
+
+State Machine - |lane|nova_v1_stage8_render_core:core|nova_v1_fp32_mvp3:mvp|state
+Name state.RESP state.AW state.AS state.MW state.MS state.IDLE 
+state.IDLE 0 0 0 0 0 0 
+state.MS 0 0 0 0 1 1 
+state.MW 0 0 0 1 0 1 
+state.AS 0 0 1 0 0 1 
+state.AW 0 1 0 0 0 1 
+state.RESP 1 0 0 0 0 1 
+
+State Machine - |lane|nova_v1_stage8_render_core:core|nova_v1_fp32_mvp3:mvp|neon_fp32_v076:unit_fp32|state
+Name state.SUM_CAPTURE state.DECODE state.MUL_CAPTURE state.RESP state.ROUND state.NORM state.MUL state.SUM state.ALIGN state.IDLE 
+state.IDLE 0 0 0 0 0 0 0 0 0 0 
+state.ALIGN 0 0 0 0 0 0 0 0 1 1 
+state.SUM 0 0 0 0 0 0 0 1 0 1 
+state.MUL 0 0 0 0 0 0 1 0 0 1 
+state.NORM 0 0 0 0 0 1 0 0 0 1 
+state.ROUND 0 0 0 0 1 0 0 0 0 1 
+state.RESP 0 0 0 1 0 0 0 0 0 1 
+state.MUL_CAPTURE 0 0 1 0 0 0 0 0 0 1 
+state.DECODE 0 1 0 0 0 0 0 0 0 1 
+state.SUM_CAPTURE 1 0 0 0 0 0 0 0 0 1 
+
+State Machine - |lane|mvu_interpolate:shadow_midpoint|state
+Name state.INPUT_READ state.ACCEPT state.SEND state.CLASSIFY state.READ state.INPUT_COMMIT state.DRAIN state.EMIT state.INPUT state.IDLE 
+state.IDLE 0 0 0 0 0 0 0 0 0 0 
+state.INPUT 0 0 0 0 0 0 0 0 1 1 
+state.EMIT 0 0 0 0 0 0 0 1 0 1 
+state.DRAIN 0 0 0 0 0 0 1 0 0 1 
+state.INPUT_COMMIT 0 0 0 0 0 1 0 0 0 1 
+state.READ 0 0 0 0 1 0 0 0 0 1 
+state.CLASSIFY 0 0 0 1 0 0 0 0 0 1 
+state.SEND 0 0 1 0 0 0 0 0 0 1 
+state.ACCEPT 0 1 0 0 0 0 0 0 0 1 
+state.INPUT_READ 1 0 0 0 0 0 0 0 0 1 
+
+State Machine - |lane|nova_shadow_visibility:rt|state
+Name state.RESP state.CHECK state.SIGN_TEST state.MUL state.DIFF state.SELECT_EDGE state.IDLE 
+state.IDLE 0 0 0 0 0 0 0 
+state.SELECT_EDGE 0 0 0 0 0 1 1 
+state.DIFF 0 0 0 0 1 0 1 
+state.MUL 0 0 0 1 0 0 1 
+state.SIGN_TEST 0 0 1 0 0 0 1 
+state.CHECK 0 1 0 0 0 0 1 
+state.RESP 1 0 0 0 0 0 1 
+
+State Machine - |lane|nexus_cache:coord_cache|state
+Name state.RESP state.WAIT_DATA state.SEND state.IDLE 
+state.IDLE 0 0 0 0 
+state.SEND 0 0 1 1 
+state.WAIT_DATA 0 1 0 1 
+state.RESP 1 0 0 1 
+
+State Machine - |lane|nova_v1_mpe_prefetch:coordinates|state
+Name state.SPEC_WAIT state.SPEC_SEND state.RESP state.DEM_WAIT state.DEM_SEND state.IDLE 
+state.IDLE 0 0 0 0 0 0 
+state.DEM_SEND 0 0 0 0 1 1 
+state.DEM_WAIT 0 0 0 1 0 1 
+state.RESP 0 0 1 0 0 1 
+state.SPEC_SEND 0 1 0 0 0 1 
+state.SPEC_WAIT 1 0 0 0 0 1 

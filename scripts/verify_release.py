@@ -4,15 +4,18 @@ from pathlib import Path
 import hashlib
 import json
 import re
+import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 SOF = 'd85790864968dd35fbfa26f8fe0f12d6a8b044923a8d5ef02698d70518572969'
 EXPECTED = {'Setup': 0.618, 'Hold': 0.193, 'Recovery': 7.094,
             'Removal': 2.226, 'Minimum Pulse Width': 6.046}
 
+
 def require(ok, message):
     if not ok:
         raise SystemExit('FAIL: ' + message)
+
 
 def digest(path):
     h = hashlib.sha256()
@@ -21,9 +24,10 @@ def digest(path):
             h.update(block)
     return h.hexdigest()
 
+
 def main():
     manifest = ROOT / 'MANIFEST_SHA256.txt'
-    require(manifest.is_file(), 'release manifest missing; full 1.0 import required')
+    require(manifest.is_file(), 'release manifest missing')
     count = 0
     for line in manifest.read_text(encoding='utf-8').splitlines():
         expected, sep, rel = line.partition('  ')
@@ -67,6 +71,7 @@ def main():
                 'original input not preserved: ' + item['preserved_path'])
     print(f'PASS: {count} manifest entries; all 471 original files preserved; SOF SHA-256 {SOF}')
     print('Timing evidence and file integrity only. This does not execute HDL or certify physical behavior.')
+
 
 if __name__ == '__main__':
     main()

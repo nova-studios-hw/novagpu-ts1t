@@ -26,7 +26,7 @@ module nova_v1_stage8_binner #(parameter MAX_TRIANGLES=64)(
  reg signed [27:0] area_left,area_right;
  reg cull_q,ground_in,drop_triangle,overlap_q;
  reg [423:0] incoming;
- reg [423:0] triangles[0:MAX_TRIANGLES-1];
+ (* ramstyle = "M9K, no_rw_check" *) reg [423:0] triangles[0:MAX_TRIANGLES-1];
  reg [423:0] tri_q;
  reg [7:0] tile_x0,tile_x1,tile_x2,tile_y0,tile_y1,tile_y2;
  reg ground_q;
@@ -65,6 +65,13 @@ module nova_v1_stage8_binner #(parameter MAX_TRIANGLES=64)(
  assign tri_ground=ground_q;
  assign finish_valid=rst_n&&state==ENDT;
  assign done_valid=rst_n&&state==DONE;
+ localparam ADDR_BITS=$clog2(MAX_TRIANGLES);
+ wire store_word=rst_n && state==STORE && !drop_triangle && triangles_stored<MAX_TRIANGLES;
+ wire fetch_word=rst_n && state==FETCH && scan_idx<triangles_stored;
+ always @(posedge clk)begin
+  if(store_word)triangles[triangles_stored[ADDR_BITS-1:0]]<=incoming;
+  if(fetch_word)tri_q<=triangles[scan_idx[ADDR_BITS-1:0]];
+ end
  always @(posedge clk)begin
   if(!rst_n)begin
    state<=IDLE;profile<=0;tx<=0;ty<=0;scan_idx<=0;
@@ -86,7 +93,7 @@ module nova_v1_stage8_binner #(parameter MAX_TRIANGLES=64)(
    STORE:begin
      if(!drop_triangle)begin
        if(triangles_stored<MAX_TRIANGLES)begin
-         triangles[triangles_stored]<=incoming;ground_ram[triangles_stored]<=ground_in;
+         ground_ram[triangles_stored]<=ground_in;
          triangles_stored<=triangles_stored+1'b1;
        end else overflow<=1;
      end
@@ -97,7 +104,7 @@ module nova_v1_stage8_binner #(parameter MAX_TRIANGLES=64)(
    // of a wide asynchronous MAX_TRIANGLES-to-1 mux of 424-bit words.
    FETCH:begin
      if(scan_idx>=triangles_stored)state<=ENDT;
-     else begin tri_q<=triangles[scan_idx];
+     else begin
                 ground_q<=ground_ram[scan_idx];state<=PREP_TILE;end
    end
    PREP_TILE:begin

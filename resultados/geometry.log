@@ -1,0 +1,6 @@
+cubo_A ground coverage=58880, after Z=58880, total colored=85181, diagonal gap=0, excess=0
+cubo_A texture levels=['0xdefb', '0xffff'], ground UV=[253, 0, 253, 0, 253, 0]
+A ground interior tested: 54524 bounds: 0 639 272 363
+cubo_B ground coverage=58880, after Z=58880, total colored=86417, diagonal gap=0, excess=0
+cubo_B texture levels=['0xdefb', '0xffff'], ground UV=[253, 0, 253, 0, 253, 0]
+PASS independent geometry/depth oracle; differing surface labels: 39028

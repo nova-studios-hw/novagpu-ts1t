@@ -1,0 +1,170 @@
+--- etapa19/lab/lane.v
++++ rc1/lab/lane.v
+@@ -11,6 +11,22 @@
+  reg [10:0] x; reg [9:0] y;
+  reg prev_vs,prev_de,front,have_image;
+  wire edge_vs=vs_in&&!prev_vs;
++ // Input coordinates are used ONLY by the host packet decoder. A long
++ // inactive-DE interval reacquires vertical origin independently of VS polarity.
++ // 4096 pixel clocks exceed a single horizontal blank and a missing line.
++ reg [12:0] input_blank;
++ wire input_frame_start=!de_in && ((input_blank==13'd4095) ||
++                         (edge_vs && (y==10'd0 || y>=10'd720)));
++ // The output is an autonomous 720p60 raster on the existing pixel clock.
++ // Incoming HS/VS/DE are deliberately not used to position output pixels.
++ reg [10:0] scan_x;
++ reg [9:0] scan_y;
++ wire scan_de=scan_x<11'd1280 && scan_y<10'd720;
++ wire scan_hs=scan_x>=11'd1390 && scan_x<11'd1430;
++ wire scan_vs=scan_y>=10'd725 && scan_y<10'd730;
++ wire scan_line_end=scan_x==11'd1649;
++ wire scan_frame_end=scan_line_end && scan_y==10'd749;
++ wire present_boundary=scan_x==11'd0 && scan_y==10'd720;
+  wire clear_ok,load_ok,ray_ok,ray_done,hit,rt_fault;
+  localparam POSE=0,CLEAR=1,LOAD=2,RAY_COORD=3,RAY_SEND=4,RAY_WAIT=5,
+    BEGIN_FRAME=6,TRIANGLE=7,END_FRAME=8,WAIT_FRAME=9,PRESENT=10,FAULT=11,TEXTURE=12,TOKEN_FACE=13,TOKEN_MATERIAL=14,TOKEN_WAIT=15;
+@@ -47,7 +63,7 @@
+  wire [4:0] scene_row=tex_phase ? (5'd15+{2'b0,tex_index[7:5]}) : (state==POSE || state==CLEAR || state==HOST_MATRIX)
+                        ? 5'd0 : {1'b0,tri_num}+5'd1;
+  nova_scene_link host_link(.clk(clk),.rst_n(rst_n),.de(de_in),.bit_in(r_in[7]),
+-  .frame_start(edge_vs),.x(x),.y(y),.boundary(state==POSE),.read_row(scene_row),
++  .frame_start(input_frame_start),.x(x),.y(y),.boundary(state==POSE),.read_row(scene_row),
+   .record(scene_record),.active(scene_active),.triangles(scene_count),.casters(scene_casters));
+  wire [287:0] face_xyz=scene_active?scene_record[287:0]:vertices;
+  wire [15:0] face_rgb=scene_active?scene_record[303:288]:color;
+@@ -118,8 +134,11 @@
+  wire signed [15:0] wave_x;
+  wire wave_valid;
+  reg signed [15:0] shadow_offset;
+- afa wave(.clk(clk),.rst_n(rst_n),.enable(state==POSE),.phase_reset(1'b0),
+-  .lut_x(angle),.lut_y(8'd0),.lut_valid(state==POSE),.delta_x(wave_x),.out_valid(wave_valid));
++ // HOST_MATRIX follows POSE (the scene bank commits at POSE). AFA remains
++ // animated for ROM. External packets have no time field: use phase zero
++ // and a fixed sample, so repeated packets never animate the shadow.
++ afa wave(.clk(clk),.rst_n(rst_n),.enable(state==HOST_MATRIX),.phase_reset(scene_active),
++  .lut_x(scene_active ? 8'd0 : angle),.lut_y(8'd0),.lut_valid(state==HOST_MATRIX),.delta_x(wave_x),.out_valid(wave_valid));
+  always @(posedge clk)begin
+   if(!rst_n) shadow_offset<=0;
+   else if(wave_valid) shadow_offset<=wave_x >>> 7;
+@@ -244,7 +263,7 @@
+  
+  // Source X sequence 0,0,1,2,2,3 ... from two source pixels per three beats.
+  reg [9:0] col;reg [1:0] hphase,vphase;reg [18:0] row_base;
+- wire inside_image=de_in&&x>=160&&x<1120;
++ wire inside_image=scan_de && scan_x>=11'd160 && scan_x<11'd1120;
+  wire [19:0] display_addr=(front?20'd307200:20'd0)+row_base+col;
+  reg [3:0] pixel;
+  always @(posedge clk)pixel<=pixels[display_addr];
+@@ -256,7 +275,7 @@
+  reg [31:0] presented,repeated,ticks,render_cycles,last_render_cycles;
+  reg [6:0] window_count,new_in_window,measured;
+  reg measured_valid;
+- wire swap=edge_vs&&state==PRESENT&&!we0&&!we1&&!we2;
++ wire swap=present_boundary && state==PRESENT && !we0 && !we1 && !we2 && !tile_write;
+  function [14:0] glyph(input [3:0] code); begin case(code)
+   0:glyph=15'b111101101101111;
+   1:glyph=15'b010110010010111;
+@@ -335,34 +354,73 @@
+   59:decimal_fps<=8'h59;
+   60:decimal_fps<=8'h60;
+   default:decimal_fps<=0;endcase end
+- wire [3:0] glyph_id=x[6:4]==1?4'd10:x[6:4]==2?4'd11:x[6:4]==3?4'd12:x[6:4]==4?decimal_fps[7:4]:decimal_fps[3:0];
++ wire [3:0] glyph_id=scan_x[6:4]==1?4'd10:scan_x[6:4]==2?4'd11:scan_x[6:4]==3?4'd12:scan_x[6:4]==4?decimal_fps[7:4]:decimal_fps[3:0];
+  wire [14:0] glyph_bits=glyph(glyph_id);
+- wire [2:0] glyph_row=y[4:2]-3'd4;
+- wire glyph_pixel=x[3:2]<3 && glyph_bits[14-glyph_row*3-x[3:2]];
++ wire [2:0] glyph_row=scan_y[4:2]-3'd4;
++ wire glyph_pixel=scan_x[3:2]<3 && glyph_bits[14-glyph_row*3-scan_x[3:2]];
+  reg hud_q;reg [7:0] hud_color;
+- always @(posedge clk)begin
+-  if(!rst_n)begin prev_vs<=0;prev_de<=0;x<=0;y<=0;col<=0;hphase<=0;vphase<=0;row_base<=0;
++ // Optional board diagnostic (SW0). Synchronize the slow switch and latch
++ // at vertical blank: no change of mode inside an active frame. The normal
++ // mode (all switches OFF) is the GPU. Test colors do not read framebuffer.
++ reg [1:0] diag_sync;
++ reg diag_mode,diag_q,diag_d;
++ reg [2:0] diag_rgb_q,diag_rgb_d;
++ wire [2:0] diag_rgb={scan_x[8]^scan_y[8],scan_x[7],scan_y[7]};
++ // Ingress: no lock or exact-period gate anywhere in the renderer/scanout.
++ always @(posedge clk)begin
++  if(!rst_n)begin prev_vs<=0;prev_de<=0;x<=0;y<=0;input_blank<=0;end
++  else begin
++   prev_vs<=vs_in;prev_de<=de_in;
++   if(de_in)begin
++    input_blank<=0;
++    if(x<11'd1280)x<=x+1'b1;
++   end else begin
++    x<=0;
++    if(input_blank<13'd4096)input_blank<=input_blank+1'b1;
++   end
++   if(input_frame_start)y<=0;
++   else if(prev_de && !de_in && y<10'd720)y<=y+1'b1;
++  end
++ end
++ // One fixed output raster: 1280/110/40/220, 720/5/5/20, positive HS/VS.
++ // Start in blank, never at a fractional line. RGB and sync share the
++ // existing M9K read -> registered palette/HUD -> output pipeline.
++ always @(posedge clk)begin
++  if(!rst_n)begin
++   scan_x<=0;scan_y<=10'd720;col<=0;hphase<=0;vphase<=0;row_base<=0;
++   diag_sync<=0;diag_mode<=0;diag_q<=0;diag_d<=0;diag_rgb_q<=0;diag_rgb_d<=0;
+    display_pixel_q<=0;image_d<=0;de_d<=0;vs_d<=0;hs_d<=0;hud_d<=0;hud_color_d<=0;
+    de_q<=0;vs_q<=0;hs_q<=0;image_q<=0;hud_q<=0;hud_color<=0;
+-   de_out<=0;hs_out<=0;vs_out<=0;r_out<=0;g_out<=0;b_out<=0;end
+-  else begin
+-   prev_de<=de_in;prev_vs<=vs_in;
+-   if(edge_vs)begin y<=0;row_base<=0;vphase<=0;end
+-   else if(prev_de&&!de_in)begin y<=y+1'b1;
+-    if(vphase!=0 && y<719)row_base<=row_base+19'd640;
+-    vphase<=vphase==2?0:vphase+1'b1;end
+-   if(!de_in)begin x<=0;col<=0;hphase<=0;end
+-   else begin x<=x+1'b1;if(inside_image)begin
+-    if(hphase!=0&&col<639)col<=col+1'b1;
+-    hphase<=hphase==2?0:hphase+1'b1;end end
+-   image_q<=inside_image&&have_image;de_q<=de_in;vs_q<=vs_in;hs_q<=hs_in;
+-   hud_q<=de_in && y>=16 && y<36 && x>=16 && x<92 && measured_valid;
++   de_out<=0;hs_out<=0;vs_out<=0;r_out<=0;g_out<=0;b_out<=0;
++  end else begin
++   diag_sync<={diag_sync[0],enable_in[0]};
++   if(present_boundary)diag_mode<=diag_sync[1];
++   if(scan_line_end)begin
++    scan_x<=0;
++    if(scan_y==10'd749)scan_y<=0;
++    else scan_y<=scan_y+1'b1;
++   end else scan_x<=scan_x+1'b1;
++   if(scan_frame_end)begin row_base<=0;vphase<=0;end
++   else if(scan_line_end && scan_y<10'd719)begin
++    if(vphase!=2'd0)row_base<=row_base+19'd640;
++    vphase<=(vphase==2'd2) ? 2'd0 : (vphase+2'd1);
++   end
++   if(!inside_image)begin col<=0;hphase<=0;end
++   else begin
++    if(hphase!=2'd0 && col<10'd639)col<=col+1'b1;
++    hphase<=(hphase==2'd2) ? 2'd0 : (hphase+2'd1);
++   end
++   image_q<=inside_image && have_image;
++   de_q<=scan_de;vs_q<=scan_vs;hs_q<=scan_hs;
++   hud_q<=scan_de && scan_y>=10'd16 && scan_y<10'd36 && scan_x>=11'd16 && scan_x<11'd92 && measured_valid;
+    hud_color<=glyph_pixel ? 8'hff : 8'h18;
++   diag_q<=scan_de && diag_mode;diag_rgb_q<=diag_rgb;
+    display_pixel_q<=pixel;image_d<=image_q;de_d<=de_q;vs_d<=vs_q;hs_d<=hs_q;
+    hud_d<=hud_q;hud_color_d<=hud_color;
+-   r_out<=hud_d?hud_color_d:(image_d?(display_pixel_q==1 ? 8'd46 : {4{display_pixel_q[3:2]}}):0);
+-   g_out<=hud_d?hud_color_d:(image_d?(display_pixel_q==1 ? 8'd85 : {8{display_pixel_q[1]}}):0);
+-   b_out<=hud_d?hud_color_d:(image_d?(display_pixel_q==1 ? 8'd95 : {8{display_pixel_q[0]}}):0);
++   diag_d<=diag_q;diag_rgb_d<=diag_rgb_q;
++   r_out<=diag_d ? {8{diag_rgb_d[2]}} : (hud_d ? hud_color_d : (image_d ? (display_pixel_q==4'd1 ? 8'd46 : {4{display_pixel_q[3:2]}}) : 8'd0));
++   g_out<=diag_d ? {8{diag_rgb_d[1]}} : (hud_d ? hud_color_d : (image_d ? (display_pixel_q==4'd1 ? 8'd85 : {8{display_pixel_q[1]}}) : 8'd0));
++   b_out<=diag_d ? {8{diag_rgb_d[0]}} : (hud_d ? hud_color_d : (image_d ? (display_pixel_q==4'd1 ? 8'd95 : {8{display_pixel_q[0]}}) : 8'd0));
+    de_out<=de_d;hs_out<=hs_d;vs_out<=vs_d;
+   end
+  end
+@@ -373,7 +431,7 @@
+    measured_valid<=0;render_cycles<=0;last_render_cycles<=0;end
+   else begin
+    if(state!=PRESENT)render_cycles<=render_cycles+1'b1;
+-   if(edge_vs)begin ticks<=ticks+1'b1;if(!swap&&have_image)repeated<=repeated+1'b1;
++   if(present_boundary)begin ticks<=ticks+1'b1;if(!swap&&have_image)repeated<=repeated+1'b1;
+     if(window_count==59)begin measured<=new_in_window+swap;window_count<=0;
+      new_in_window<=0;measured_valid<=1;end
+     else begin window_count<=window_count+1'b1;new_in_window<=new_in_window+swap;end

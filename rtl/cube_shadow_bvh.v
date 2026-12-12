@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 module cube_shadow_bvh #(
  parameter PRECOMPUTED_BOUNDS=0
 )(input wire clk,clear,load,input wire [3:0] triangle,

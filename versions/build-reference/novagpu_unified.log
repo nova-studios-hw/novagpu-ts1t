@@ -1,0 +1,4 @@
+PASS NVG1 host MMIO + serial TTU query
+PASS unified geometry command entered actual render path (use +FULL_FRAME)
+PASS tb_novagpu_unified
+../tests/tb_novagpu_unified.v:226: $finish called at 5350000 (1ps)

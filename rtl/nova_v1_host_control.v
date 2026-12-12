@@ -147,7 +147,7 @@ module nova_v1_host_control (
        irq_pending,pending,1'b1};
      12'h00c:begin
       if(mm_write)begin
-       if(mm_wstrb!=4'hf||mm_wdata[31:8]!=0||pending)
+       if(mm_wstrb!=4'hf||mm_wdata[31:3]!=0||pending)
         mm_rsp_error<=1;
        else begin
         pending_op<=mm_wdata[2:0];pending<=1;

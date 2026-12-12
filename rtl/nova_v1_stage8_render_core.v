@@ -11,6 +11,7 @@
 module nova_v1_stage8_render_core #(
  parameter MAX_TRIANGLES=64,
  parameter LOCAL_TILE_SINK=0,
+ parameter REGISTERED_SHADOW=0,
  parameter [31:0] FRAME1_BASE=32'h0012c000
 )(
  output wire tile_write,output wire [9:0] tile_pixel_x,output wire [8:0] tile_pixel_y,
@@ -167,7 +168,7 @@ module nova_v1_stage8_render_core #(
   .done_valid(bm_done),.done_ready(state==RENDER&&render_idle&&writer_idle&&!scan_busy),
   .overflow(bm_overflow),.triangles_stored(triangles_stored),
   .tiles_processed(tiles_processed),.triangles_emitted(triangles_binned));
- nova_v1_stage8_uv_tile tile_renderer(
+ nova_v1_stage8_uv_tile #(.REGISTERED_SHADOW(REGISTERED_SHADOW)) tile_renderer(
   .shadow_x(shadow_x),.shadow_y(shadow_y),
   .clk(clk),.rst_n(rst_n),.profile_standard(profile),
   .neon_enable(neon_enable),.neon_red_bias(neon_red_bias),

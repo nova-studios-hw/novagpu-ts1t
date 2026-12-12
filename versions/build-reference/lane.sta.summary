@@ -1,0 +1,101 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1000mV 100C Model Setup 'input_clk'
+Slack : 0.562
+TNS   : 0.000
+
+Type  : Slow 1000mV 100C Model Setup 'output_clk'
+Slack : 7.974
+TNS   : 0.000
+
+Type  : Slow 1000mV 100C Model Hold 'input_clk'
+Slack : 0.220
+TNS   : 0.000
+
+Type  : Slow 1000mV 100C Model Hold 'output_clk'
+Slack : 0.792
+TNS   : 0.000
+
+Type  : Slow 1000mV 100C Model Recovery 'input_clk'
+Slack : 6.628
+TNS   : 0.000
+
+Type  : Slow 1000mV 100C Model Removal 'input_clk'
+Slack : 3.601
+TNS   : 0.000
+
+Type  : Slow 1000mV 100C Model Minimum Pulse Width 'input_clk'
+Slack : 6.119
+TNS   : 0.000
+
+Type  : Slow 1000mV 100C Model Minimum Pulse Width 'output_clk'
+Slack : 6.617
+TNS   : 0.000
+
+Type  : Slow 1000mV -40C Model Setup 'input_clk'
+Slack : 1.596
+TNS   : 0.000
+
+Type  : Slow 1000mV -40C Model Setup 'output_clk'
+Slack : 7.934
+TNS   : 0.000
+
+Type  : Slow 1000mV -40C Model Hold 'input_clk'
+Slack : 0.363
+TNS   : 0.000
+
+Type  : Slow 1000mV -40C Model Hold 'output_clk'
+Slack : 0.703
+TNS   : 0.000
+
+Type  : Slow 1000mV -40C Model Recovery 'input_clk'
+Slack : 7.048
+TNS   : 0.000
+
+Type  : Slow 1000mV -40C Model Removal 'input_clk'
+Slack : 3.363
+TNS   : 0.000
+
+Type  : Slow 1000mV -40C Model Minimum Pulse Width 'input_clk'
+Slack : 6.076
+TNS   : 0.000
+
+Type  : Slow 1000mV -40C Model Minimum Pulse Width 'output_clk'
+Slack : 6.658
+TNS   : 0.000
+
+Type  : Fast 1000mV -40C Model Setup 'input_clk'
+Slack : 6.365
+TNS   : 0.000
+
+Type  : Fast 1000mV -40C Model Setup 'output_clk'
+Slack : 10.271
+TNS   : 0.000
+
+Type  : Fast 1000mV -40C Model Hold 'input_clk'
+Slack : 0.190
+TNS   : 0.000
+
+Type  : Fast 1000mV -40C Model Hold 'output_clk'
+Slack : 0.358
+TNS   : 0.000
+
+Type  : Fast 1000mV -40C Model Recovery 'input_clk'
+Slack : 9.515
+TNS   : 0.000
+
+Type  : Fast 1000mV -40C Model Removal 'input_clk'
+Slack : 1.964
+TNS   : 0.000
+
+Type  : Fast 1000mV -40C Model Minimum Pulse Width 'input_clk'
+Slack : 6.049
+TNS   : 0.000
+
+Type  : Fast 1000mV -40C Model Minimum Pulse Width 'output_clk'
+Slack : 6.565
+TNS   : 0.000
+
+------------------------------------------------------------

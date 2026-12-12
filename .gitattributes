@@ -1,0 +1,11 @@
+# Retain exact bytes (including original CRLF) in the compiled release.
+* -text
+*.sof binary
+*.qdb binary
+*.cdb binary
+*.ddb binary
+*.tdb binary
+*.rcfdb binary
+*.mp4 binary
+*.png binary
+*.jpg binary

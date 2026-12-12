@@ -28,26 +28,37 @@ module gia_predictor #(parameter INDEX_BITS=3, TOLERANCE=2)(
  wire signed [18:0] dy=$signed({sy[17],sy})-$signed({ey[idx][17],ey[idx]});
  wire signed [18:0] dz=$signed({sz[17],sz})-$signed({ez[idx][17],ez[idx]});
  localparam signed [18:0] LIMIT=TOLERANCE;
- wire accurate=(dx>=-LIMIT&&dx<=LIMIT&&dy>=-LIMIT&&dy<=LIMIT&&dz>=-LIMIT&&dz<=LIMIT);
+ reg signed [18:0] err_x,err_y,err_z;
+ reg [1:0] prior_score;
+ reg eligible,successive,pending;
+ reg [INDEX_BITS-1:0] accepted_index;
+ wire accurate=(err_x>=-LIMIT&&err_x<=LIMIT&&err_y>=-LIMIT&&err_y<=LIMIT&&err_z>=-LIMIT&&err_z<=LIMIT);
  reg [1:0] score;
  always @* begin
  score=0;
- if(consecutive&&previous_prediction[idx]&&accurate)
- score=(scores[idx]==3)?2'd3:scores[idx]+2'd1;
+ if(eligible&&accurate)
+ score=(prior_score==3)?2'd3:prior_score+2'd1;
  end
- assign obs_ready=rst_n&&(!out_valid||out_ready);
+ assign obs_ready=rst_n&&!pending&&(!out_valid||out_ready);
  always @(posedge clk) begin
  if(!rst_n) begin
- live<=0;previous_prediction<=0;out_valid<=0;out_id<=0;out_frame<=0;
+ pending<=0;live<=0;previous_prediction<=0;out_valid<=0;out_id<=0;out_frame<=0;
  prediction_valid<=0;trusted<=0;confidence<=0;px<=0;py<=0;pz<=0;
  end else begin
  if(out_valid&&out_ready)out_valid<=0;
+ if(pending)begin
+ pending<=0;out_valid<=1;confidence<=score;trusted<=successive&&score>=2;
+ scores[accepted_index]<=score;
+ end
  if(obs_valid&&obs_ready)begin
- out_valid<=1;out_id<=object_id;out_frame<=frame_id+16'd1;
- prediction_valid<=consecutive;trusted<=consecutive&&score>=2;confidence<=score;
+ pending<=1;accepted_index<=idx;prior_score<=scores[idx];
+ eligible<=consecutive&&previous_prediction[idx];successive<=consecutive;
+ err_x<=dx;err_y<=dy;err_z<=dz;
+ out_id<=object_id;out_frame<=frame_id+16'd1;
+ prediction_valid<=consecutive;
  px<=consecutive?nx:sx;py<=consecutive?ny:sy;pz<=consecutive?nz:sz;
  live[idx]<=1;tags[idx]<=object_id;frames[idx]<=frame_id;
- hx[idx]<=x;hy[idx]<=y;hz[idx]<=z;scores[idx]<=score;
+ hx[idx]<=x;hy[idx]<=y;hz[idx]<=z;
  previous_prediction[idx]<=consecutive;
  ex[idx]<=consecutive?nx:sx;ey[idx]<=consecutive?ny:sy;ez[idx]<=consecutive?nz:sz;
  end end end

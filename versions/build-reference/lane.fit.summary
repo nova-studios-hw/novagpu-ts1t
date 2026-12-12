@@ -1,0 +1,16 @@
+Fitter Status : Successful - Fri Dec 11 22:59:04 2026
+Quartus Prime Version : 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
+Revision Name : lane
+Top-level Entity Name : lane
+Family : Cyclone 10 LP
+Device : 10CL120ZF484I8G
+Timing Models : Final
+Total logic elements : 86,562 / 119,088 ( 73 % )
+    Total combinational functions : 67,027 / 119,088 ( 56 % )
+    Dedicated logic registers : 48,157 / 119,088 ( 40 % )
+Total registers : 48157
+Total pins : 63 / 278 ( 23 % )
+Total virtual pins : 0
+Total memory bits : 2,779,072 / 3,981,312 ( 70 % )
+Embedded Multiplier 9-bit elements : 212 / 576 ( 37 % )
+Total PLLs : 0 / 4 ( 0 % )

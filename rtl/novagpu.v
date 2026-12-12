@@ -3,7 +3,7 @@
 // 1280x720 is an elastic *logical* scaled output, not a physical HDMI PHY.
 // The PCIe port is AXI4-Lite at the output of a separately supplied endpoint.
 // DDR memory controller, board clocks, video PHY and I/O constraints are external.
-module novagpu (
+module novagpu #(parameter OUTPUT_720P=1) (
  input wire clk,rst_n,pix_clk,pix_rst_n,
  input wire [11:0] s_axi_awaddr,input wire s_axi_awvalid,
  output wire s_axi_awready,
@@ -172,7 +172,7 @@ module novagpu (
  wire [9:0] scaled_y;
  wire [15:0] scaled_rgb565;
  nova_v1_stage10_scan_scaler scale (
-  .clk(clk),.rst_n(rst_n),.enabled(1'b1),.profile_standard(1'b1),
+  .clk(clk),.rst_n(rst_n),.enabled(OUTPUT_720P!=0),.profile_standard(1'b1),
   .s_valid(scan_valid),.s_ready(scan_ready),
   .s_x(scan_x),.s_y(scan_y),.s_rgb565(scan_rgb565),.s_last(scan_last),
   .m_valid(scaled_valid),.m_ready(scaled_ready),
@@ -181,7 +181,7 @@ module novagpu (
  );
  nova_v1_video_port_mux video (
   .clk(clk),.rst_n(rst_n),.pix_clk(pix_clk),.pix_rst_n(pix_rst_n),
-  .port_select(video_port),.timing_720p(1'b1),
+  .port_select(video_port),.timing_720p(OUTPUT_720P!=0),
   .scan_valid(scaled_valid),.scan_ready(scaled_ready),
   .scan_x(scaled_x),.scan_y(scaled_y),
   .scan_rgb565(scaled_rgb565),.scan_line_last(scaled_last),

@@ -1,0 +1,6 @@
+PASS driver matrix stack, invalid operations, limits, primitive assembly and TTU range
+Reference casters, triangles: (12, 14)
+PASS JPG: all 12288 sampled bits equal original scene.bin; minimum threshold distance 122
+JPEG SHA256 b1c7e19b6aaf29e8390be9e30e17a38226ae986683e2615a31b2f9a6c1d44a2c
+C demo regenerated scene: byte-identical
+PASS second scene: different geometry and color, valid CRC, 12288 JPEG bits; corrupted packet rejected by independent CRC oracle
