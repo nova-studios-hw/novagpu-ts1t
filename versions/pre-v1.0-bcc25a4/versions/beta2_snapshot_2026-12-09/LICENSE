@@ -1,0 +1,47 @@
+NovaGPU TS1T -- Evaluation and Study License, revision 1.0 (2026)
+Copyright (c) 2026 nova-studios-hw and the respective contributors.
+All rights reserved except as expressly permitted below.
+
+1. PERMITTED: You may view, download, clone, inspect, learn from, simulate,
+   synthesize, and run this release of the NovaGPU TS1T source and examples
+   for your own non-commercial study, verification, educational research,
+   bug reporting, and evaluation. You may make private, local modifications
+   strictly as necessary to perform those permitted evaluations.
+
+2. NOT PERMITTED without separate written permission: incorporating any
+   code, RTL, algorithms embodied as implementations, design files,
+   bitstreams, or substantial portions of this release into another
+   project, product, service, library, publication of source code, training
+   dataset, or derivative distribution; distributing a modified copy;
+   sublicensing; commercial exploitation; or claiming this work as yours.
+   A public fork is not a grant to republish modified source outside the
+   access necessary for GitHub's normal technical fork mechanism.
+
+3. REPORTING: You may publish independent measurements, criticism and
+   findings, with attribution and without redistributing substantial
+   protected source. Cite "NovaGPU TS1T, nova-studios-hw" and the exact
+   commit or tag whenever practical.
+
+4. SCOPE: This license applies ONLY to material for which the licensor
+   controls sufficient rights and that is expressly distributed as part
+   of this Beta release. It does NOT revoke previously granted rights,
+   including the MIT license under which the repository's earlier
+   material was distributed. Prior MIT-covered snapshots remain subject
+   to their original grants, including copies already obtained. The
+   historical snapshot in archive/original-before-beta/ contains its
+   historical MIT LICENSE. Third-party components retain their own
+   notices and terms; no additional rights are granted to them here.
+
+5. NO TRADEMARK RIGHTS: The name NovaGPU and logos are not licensed for
+   endorsement or branding of other products.
+
+6. NO WARRANTY: THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE
+   LAW, THE AUTHORS ARE NOT LIABLE FOR CLAIMS ARISING FROM ITS USE.
+
+For integration, distribution, commercial or research-project reuse,
+request separate written permission from the relevant rights holders.
+
+This is a SOURCE-AVAILABLE license, NOT an OSI-approved open-source
+license. The restrictions above intentionally prohibit reuse in other
+projects. The exact legal interpretation depends on applicable law.

@@ -1,0 +1,18 @@
+# Quartus / EDA working products are generated locally
+build/
+db/
+incremental_db/
+output_files/
+output_files_v10_beta2/
+*.sof
+*.pof
+*.rpt
+*.summary
+*.smsg
+*.qws
+*.qdf
+*.bak
+*.vvp
+__pycache__/
+*.pyc
+.DS_Store
