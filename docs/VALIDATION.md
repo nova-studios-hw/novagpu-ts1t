@@ -25,3 +25,7 @@ SOF SHA-256: d85790864968dd35fbfa26f8fe0f12d6a8b044923a8d5ef02698d70518572969.
 | OpenGL certification | Not claimed |
 
 Build the supplied project with Quartus device support: open lab/lane.qpf or run quartus_sh --flow compile lane in lab. Review output_files/lane.sta.rpt and lane.sta.summary, lane.fit.rpt, lane.map.rpt and lane.flow.rpt. Check the SOF hash. Run software tests with bash tests/run_models.sh and HDL with bash tests/regression.sh or the PowerShell counterpart; Icarus Verilog is required. The stricter validation script requires fresh HDL logs and captures. For physical follow-up, use C10 normal, program the correct SOF, capture ROM at multiple instants, upload cubo.jpg unmodified, record at least three outputs, compare an alternative scene and an invalid CRC with the same SOF. Save board ID, switch state and capture times.
+
+## Distribution integrity
+
+The supplied archive contains 471 files. The compiled QSF differs from the pre-build QSF only in the position of the root partition assignment and blank lines. The distributed audit recognizes the exact compiled QSF hash. RTL and SDC are unchanged. Once the complete archive is imported, `python scripts/verify_release.py` checks all original bytes and the 24 reported timing checks without recompiling. This check and the structural audit passed locally on the prepared distribution; the full HDL regression remains pending.
