@@ -1,0 +1,9 @@
+# NovaGPU TS1T 1.0 — independent video output
+
+The physical top forwards the existing 74.25 MHz input clock. Output timing is generated independently of incoming HS, VS and DE: 1,650 x 750 total, 1280 x 720 active; positive sync, HS width 40 clocks, VS width five lines; 1,237,500 clocks/frame. The nominal scanout is 60 Hz, not a claim of 60 unique rendered frames per second.
+
+The picture occupies x=160..1119. Mapping is sx=floor(2*(x-160)/3), sy=floor(2*y/3). Side bars are 160 pixels each. The source phase counters avoid division hardware. The back surface is written through registered write stages, and the front surface changes only in vertical blanking after DRAIN and completion of outstanding writes. If rendering is late, the previous complete image is repeated. The synchronous memory, palette, RGB and sync controls are aligned through the output pipeline.
+
+The receiver maintains separate input coordinates and reacquires origin after a sufficiently long inactive DE interval or a qualifying VS edge. This protects the output from input discontinuity while preserving scene ingress. AFA uses a fixed sample for host scenes, while the ROM remains animated. The local shadow filter's ordered 4 x 4 dither is intentional. A four-bit palette can collapse some texture intensities; a precision increase requires new resource/timing validation.
+
+SW0 selects the independent diagnostic pattern, latched during blanking; OFF returns to rendering. The physical video shows both that pattern and the textured cube with a visible shadow and continuous red ground. The exact electrical cause of prior corruption has not been measured, and the recording is not a continuous frame capture. The software model compared 52 frames (47,923,200 pixels) across reset offsets, bank changes and input interruptions without discrepancy; this is not HDL execution.

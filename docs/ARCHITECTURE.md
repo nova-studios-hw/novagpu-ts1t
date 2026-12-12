@@ -1,55 +1,29 @@
-> ARCHIVO HISTÓRICO BETA 2 (9 DE DICIEMBRE DE 2026). Este texto refleja la revisión anterior. Para el avance de NovaGPU TS1T 1.0, la evidencia de la etapa 16 y el plan acotado de la etapa 17, consulte [dossier técnico](NOVAGPU_1_0_DOSSIER_TECNICO.md).
+# NovaGPU TS1T 1.0 — architecture reference
 
-# Beta architecture and engineering path
+This describes the maintainer's compiled 1.0 build, whose complete source import is pending on the default branch. See the validation register for evidence and limits.
 
-This document describes the active, electrically fitted Beta design;
-it does not claim that every historic conceptual unit is part of its live path.
+The physical top is `lab/lane.v`, operating on the Cyclone 10 LP 10CL120ZF484I8G at 74.25 MHz. A C application calls NovaGL, encodes NGP1 geometry/texture records as a JPEG and sends them through the laboratory video input. The receiver validates CRC and publishes the scene bank at a render boundary. A geometry pipeline performs FP32 matrix transformation, homogeneous clipping and viewport projection. A tile binner dispatches triangles to 16 x 16 tiles; rasterization resolves edge coverage, perspective UV and LESS depth, RGB565 texture modulation, shadow visibility and color. The writer stores the final palette indices in the back framebuffer. Presentation reads the front framebuffer, swaps during vertical blanking and outputs RGB/DE/HS/VS using independent 720p timing.
 
-## Rendering pipeline
-The 3D source stores a cube (8 vertices, 12 triangles); the vertex projector
-rotates vertices in fixed-point arithmetic, applies perspective projection,
-and feeds the triangle edge rasterizer. A 9-bit inverse-depth buffer
-determines surface visibility. A 16-bit RGB565 color RAM retains the
-composed scene. The 320x180 frame is handed off in 450 batches of 128
-pixels to NEON (128 concurrent per-lane color operations in each batch),
-then to a double-buffered scanout system. The 1280x720 lab input timing is
-used to present a 4x scaled result; it is not 720p native rasterization.
+| Technology | Implemented role and scope |
+| --- | --- |
+| NEON FP32 | `neon_fp32_v076` and `nova_v1_fp32_mvp3`: shared sequential binary32 add/multiply and matrix/vertex processing. Not 128 FP32 ALUs, not Arm NEON. |
+| NEON SIMD128 | 128 parallel RGB565 integer color-bias lanes. Not 128 general-purpose shaders. |
+| TMU | `token_matching_unit` matches tagged geometry/material tokens with bounded slots and backpressure. Actual texture sampling is in raster/UV logic. |
+| TTU / BVH | Specialized directional shadow-caster edge tests and grouped conservative bounds; up to 12 casters in physical scene. No general reflection or global illumination claim. Portable compact intersection module is distinct. |
+| GIA | Geometry prediction with confidence; schedules shadow-grid halves, not a neural graphics predictor. |
+| AFA | Sampling phase/waveform offsets; fixed phase for external scenes, animated ROM sampling. |
+| MVU | Visibility-block interpolation; not full-frame frame generation. |
+| MPE | Coordinate prefetch and ready/valid transactions. |
+| NEXUS | Small cache on the coordinate lookup path; not a coherent general VRAM hierarchy. |
+| Budget controller | Windowed admission of visibility work, not a guarantee of arbitrary frame rate. |
+| Shadow filter | Bilinear reconstruction and 4 x 4 ordered threshold pattern. |
+| Shader cluster | Bounded material/color operations, not GLSL or arbitrary shader programming. |
+| Raster/Z | Homogeneous clipping, perspective UV/depth interpolation, 16 x 16 tiles, depth test and per-material shadow flags. |
+| PVA | RGB565 gamma LUT and color conversion before palette reduction. |
+| Framebuffer and scanout | Two 640 x 480 four-bit surfaces, drained writer, independent output raster and diagnostic mode. |
 
-## Ray-shadow TTU
-The rotated 3D cube vertices are sent to a dedicated TTU. One shared
-serial Möller–Trumbore intersection engine tests 280 ground sample rays
-(40x7) against up to 12 animated cube triangles per scene. Successful
-tests form a dynamic 8x8-pixel-per-sample hard-shadow mask, composited only
-where the ground remains visible. Tests are not pre-baked 2D shadows;
-the precomputed ground sample **locations** ROM is not a hit-mask.
+The two surfaces consume 2,457,600 logical bits; the fitted build uses 2,779,072 memory bits and 360 M9Ks. The framebuffer uses 300 M9Ks. Per-tile depth avoids a full-screen depth buffer. Output is a 960 x 720 centered image with 160-pixel side bars in 1280 x 720 active video.
 
-TTU is not generic ray tracing: no multiple bounces, reflections, BVH
-traversal in the current active datapath, denoising or texture material
-evaluation. It does not use 128 TTU ALUs; the 128 lanes belong to NEON.
+The portable `rtl/novagpu.v` target provides AXI4-Lite/MMIO, external-memory arbitration and VGA/video streams with separate pixel clock. Its FIFO/CDC, scanout stream, timing and port multiplexer are not the same as the physically demonstrated board top. It requires its own board, clock, memory and validation; no PCIe or operating-system graphics stack is demonstrated.
 
-## Timing closure method
-Digital project gates identified logic/routing issues, then Quartus
-synthesis and TimeQuest identified combinational critical paths. Source
-changes separated primitive preparation, projection multiplication and
-HUD pixel selection into registered stages while preserving video
-synchronization and a nominal input period of 13.470 ns (about 74.24 MHz).
-No false-path or multicycle exception was added to conceal setup failures.
-The current evidence reports +1.332 ns setup in Slow 100C; more corners and
-external I/O constraints must still be checked.
-
-## What is NOT part of this Beta
-UV texture interpolation and sampling on the live cube, a programmable
-IEEE-754 FP32 pixel shader, generic shader ISA/driver, Tiny RPG asset
-loading, PCIe/VRAM and sustained real-world 60 unique FPS qualification
-remain future work. Other exploratory modules in historical snapshots do
-not become "integrated" by residing in the repository.
-
-## Experimental history in one technical narrative
-Starting from digital counters and physical color diagnostics, the system
-introduced scene commands, triangle geometry, clock-domain video, depth,
-double-buffered 3D composition, verified 128-lane SIMD color processing,
-and measured/counted rendering events. A registered perspective projector
-and pipelined HUD addressed observed TimeQuest failures. The present TTU
-integrates genuine 3D intersections without increasing the FPGA's limited
-framebuffer budget. Mathematical oracles, RTL simulation and fitted
-reports are distinct proof levels; each is recorded in VERIFICATION.md.
+The bounded profile supports one 16 x 16 texture and up to 14 triangles per input scene. Complete filenames, pin assignments and source notices are retained in the compiled project distribution. Presence of a module in a project does not prove it survives synthesis or is exercised in every scene.
